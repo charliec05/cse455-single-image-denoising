@@ -8,6 +8,7 @@ We reproduce Zero-Shot Noise2Noise: a small convolutional network fitted from sc
 ## Deliverables
 
 - [Project report](output/pdf/single_image_denoising_report.pdf), with editable [LaTeX source](report/main.tex).
+- [Editable Google Docs report](https://docs.google.com/document/d/1NBPW-tchbEEWSNSI6tpj0s2-kSu0KbM9NHiEHnUH6s4/edit): text, tables, and most equations are editable; the two matrix equations use high-resolution images to preserve their layout. Access follows the document's Drive permissions.
 - [Google Slides and speaking plan](presentation/README.md): six slides, four minutes speaking and one minute Q&A.
 - [Speaker notes](presentation/speaker_notes.md) and [Q&A preparation](presentation/qa.md).
 - [Complete result summary](results/kodak24-v1/summary.json), [per-image measurements](results/kodak24-v1/per_image.csv), and [independent audit](results/kodak24-v1/audit.json).
