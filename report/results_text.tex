@@ -1,0 +1,128 @@
+\section{Results}
+\label{sec:results}
+
+The complete run contains 144 main fits, 16 no-consistency fits, and 24 additional correlated-noise fits. All 184 cases passed an independent audit of their saved arrays, source hashes, regenerated noise, and recomputed PSNR/SSIM. There are no failed or omitted cases in the reported matrix. Each main-condition mean uses 24 images; ablations and correlation comparisons use the same eight preselected images.
+
+\subsection{Quality across noise conditions}
+
+\begin{table}[H]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{Mean PSNR (dB) / SSIM on the 24 Kodak center crops. Inputs and predictions are scored without clipping. Filter settings were chosen separately for each condition on development images.}
+\label{tab:quality}
+\begin{tabular}{lrrrr}
+\toprule
+Condition & Noisy & Gaussian filter & Bilateral filter & ZS-N2N\\
+\midrule
+Gaussian $\sigma=10$ & 28.13 / 0.694 & 30.56 / 0.803 & 31.41 / 0.876 & 33.27 / 0.896\\
+Gaussian $\sigma=25$ & 20.18 / 0.367 & 26.26 / 0.649 & 26.47 / 0.678 & 28.71 / 0.769\\
+Gaussian $\sigma=50$ & 14.15 / 0.174 & 23.84 / 0.555 & 22.67 / 0.453 & 25.00 / 0.603\\
+Poisson $\lambda=10$ & 13.75 / 0.183 & 23.66 / 0.552 & 21.88 / 0.432 & 24.80 / 0.604\\
+Poisson $\lambda=25$ & 17.73 / 0.306 & 25.12 / 0.626 & 24.17 / 0.570 & 27.23 / 0.720\\
+Poisson $\lambda=50$ & 20.74 / 0.417 & 26.52 / 0.677 & 26.52 / 0.674 & 29.08 / 0.791\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:quality} gives all six conditions. \method{} has higher mean PSNR than both filters in 6/6 conditions. Its difference from the stronger filter mean ranges from +1.15 to +2.56~dB. At Gaussian $\sigma=25$, the network reaches 28.71~dB and 0.769 SSIM; at Poisson $\lambda=25$, it reaches 27.23~dB and 0.720 SSIM. These comparisons concern the two implemented filters. They do not rank \method{} against modern pretrained or self-supervised neural denoisers.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{quality_by_condition.pdf}
+\caption{Quality across the six noise settings. Increasing Gaussian $\sigma$ adds noise, whereas increasing Poisson $\lambda$ reduces it. Lines connect condition means, not additional observations.}
+\label{fig:quality}
+\end{figure}
+
+The aggregate table can hide differences between scenes. The released per-image CSV records every score; the summary standard deviations describe variation across images, not repeated noise draws. We therefore use matched visual examples as a second check on what the numerical improvement means.
+
+\subsection{Processing time and visual examples}
+
+\begin{table}[t]
+\centering\small
+\caption{Seconds per image across all 144 main cases. Network time includes initialization, optimization, and output retrieval. Filtering runs on CPU; the network runs on MPS. This is not a hardware-matched speedup comparison.}
+\label{tab:runtime}
+\begin{tabular}{llrrr}
+\toprule
+Method & Backend & Mean & Median & Std. dev.\\
+\midrule
+Gaussian filter & CPU & 0.005 & 0.004 & 0.003\\
+Bilateral filter & CPU & 0.309 & 0.259 & 0.146\\
+ZS-N2N & MPS & 17.069 & 16.073 & 2.780\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The network's average denoising time is 17.07 seconds per image (Table~\ref{tab:runtime}). A small parameter count does not make this a single-forward-pass method: each output requires a new optimization. The classical filters are much faster on our setup. This cost matters when deciding whether the measured quality gain is useful for a larger image collection. All primary fits use the same network dimensions and update count. Wall-clock times can vary with system load and cache state; we did not isolate a runtime effect of noise type.
+
+For Gaussian $\sigma=25$, we rank the 24 cases by the network's PSNR minus the Gaussian filter's PSNR. Figure~\ref{fig:examples} shows the lower median case, \texttt{kodim06} (+2.43~dB), and the smallest-difference case, \texttt{kodim14} (+1.24~dB). This rule was applied to the complete condition rather than selecting only the most favorable output. Every panel uses the same crop and display range; clean references are shown only for comparison.
+In the boat crop, the network retains more thin rigging and water texture than the smoother filter outputs. The rafting crop still shows visible grain on skin and in the water, despite sharper boundaries than the Gaussian-filtered result. A higher PSNR does not mean that either output matches the clean reference.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{example_median.pdf}\\[-2pt]
+\includegraphics[width=\linewidth]{example_worst.pdf}
+\caption{Gaussian $\sigma=25$: lower median PSNR difference relative to Gaussian filtering (top) and smallest difference (bottom). Panels are clean, noisy, Gaussian filter, bilateral filter, and ZS-N2N. Display clipping is shared across methods and is not used for numerical scores. Image sources: Kodak image suite.}
+\label{fig:examples}
+\end{figure}
+
+\subsection{Consistency and optimization length}
+
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{Matched eight-image consistency ablation. PSNR difference is full loss minus no consistency. Other settings, noisy inputs, and initialization seeds are shared.}
+\label{tab:ablation}
+\begin{tabular}{lrrrrr}
+\toprule
+Noise & Full PSNR & No cons. & $\Delta$ dB & Full sec. & No cons. sec.\\
+\midrule
+Gaussian 25 & 28.87 & 29.00 & -0.13 & 20.15 & 5.79\\
+Poisson 25 & 27.32 & 27.29 & +0.03 & 15.07 & 5.95\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Including consistency has different effects across the tested noise models. The paired mean PSNR differences are -0.13~dB for Gaussian noise and +0.03~dB for Poisson noise (Table~\ref{tab:ablation}). The ablation also changes computation: without consistency, ordinary updates no longer evaluate the full-resolution branch. The no-consistency variant is faster in both measured conditions. Its lower runtime should therefore be considered together with the change in quality.
+
+The PSNR result is therefore not a uniform gain from consistency under our settings. SSIM changes by -0.003 for Gaussian noise and +0.012 for Poisson noise. In particular, the small positive Poisson PSNR difference should be considered alongside its SSIM increase. The eight-image, single-seed comparison is too limited to establish that the term is unnecessary in general.
+
+The iteration curves in Figure~\ref{fig:iterations} use post-update outputs from the same trajectories. Between steps 500 and 1,000, the full model's mean PSNR changes by +0.26~dB for Gaussian noise and +0.10~dB for Poisson noise on this subset. We report the fixed final budget even when an earlier checkpoint is better for an individual image. These curves describe progress under our settings; they do not establish an optimal stopping rule for new images.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{iteration_ablation.pdf}
+\caption{Mean PSNR at recorded optimization steps on the fixed eight-image subset. Both loss variants use the same input and initialization seed per case.}
+\label{fig:iterations}
+\end{figure}
+
+\subsection{Correlated noise as a failure test}
+
+At fixed full-resolution Gaussian variance, increasing the correlated component from $\rho=0$ to $\rho=1$ changes \method{} from 28.87 to 20.51~dB (-8.36~dB; Figure~\ref{fig:correlation}). The reference at zero uses exactly the same eight scenes as the nonzero settings. Filter parameters remain frozen from independent-noise development data.
+
+The paired views explain why this is a useful stress test. Let $A=D_1(\varepsilon_\rho)$ and $B=D_2(\varepsilon_\rho)$. Writing $v=(25/255)^2$ for the input noise variance, the horizontal/vertical covariance is $2\rho v/3$ and the diagonal covariance is $4\rho v/9$. Summing the relevant terms gives
+\begin{equation}
+ \operatorname{Corr}(A,B)=\frac{12\rho}{9+4\rho}.
+\end{equation}
+Thus, even though the views use disjoint pixels, their noise correlation reaches $12/13\approx0.923$ at $\rho=1$. Their targets then share much of the input noise. This is a property of our specified noise generator, not a performance guarantee. The intervention also increases downsampled noise variance; only the full-resolution marginal variance is held constant.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=.85\linewidth]{correlated_noise.pdf}
+\caption{Fixed-variance correlated-noise stress test on eight images. The horizontal axis is the correlated component's variance fraction, not the adjacent-pixel correlation coefficient. All means include the same scenes.}
+\label{fig:correlation}
+\end{figure}
+
+\FloatBarrier
+\section{Discussion and Limitations}
+\label{sec:discussion}
+
+The useful tradeoff is a compact model that can adapt to one image without a pretrained denoising dataset, at the cost of per-image optimization. The filter comparisons and loss ablation measure that tradeoff under a fixed implementation. They do not isolate every design choice: hidden width, activation, padding, and optimizer are our declared reproduction choices, and the paper's reported hardware and metric details differ from this setup.
+
+Several limits matter. The benchmark contains 24 center crops, and each image--condition pair has only one noise and initialization realization. Cross-image variation cannot replace a repeat-seed experiment. Synthetic Gaussian and Poisson noise also omit many camera effects. The correlated-noise test challenges one assumption in a controlled way, but it is not a complete camera model. Finally, two classical filters provide accessible reference points, not a comprehensive comparison with current denoisers.
+
+\section{Conclusion and Future Work}
+\label{sec:conclusion}
+
+Our reproduction completes the six-condition Kodak evaluation and matched loss, iteration, and correlation studies. It achieves higher mean PSNR than both implemented filters in 6/6 conditions, while requiring approximately 17.1 seconds per image, including optimization, on the measured setup. The correlation analysis shows why disjoint pixels alone are insufficient to guarantee independent noisy training targets.
+
+The next experiments would repeat noise and initialization seeds, add a second image collection and real noisy observations, and include stronger denoising baselines. A further practical question is whether an image-only stopping rule can reduce runtime without using the unavailable clean target. Testing boundary handling and retaining more fine detail would also help separate implementation choices from the limits of paired downsampling.

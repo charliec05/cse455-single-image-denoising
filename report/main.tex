@@ -1,0 +1,263 @@
+\documentclass{article}
+% Official style, obtained without modification from:
+% https://media.neurips.cc/Conferences/NeurIPS2026/Formatting_Instructions_For_NeurIPS_2026.zip
+% This is a course report, not an accepted NeurIPS conference paper.
+\usepackage[preprint]{neurips_2026}
+\makeatletter
+\renewcommand{\@noticestring}{CSE 455, University of Washington, Autumn 2026.}
+\makeatother
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{microtype}
+\usepackage{url}
+\usepackage{float}
+\usepackage{placeins}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Single-Image Denoising with a 2-Layer Network},pdfauthor={Chang Liu, Charlie Chen, Harry Lu, Yuye Chen}}
+\setcitestyle{numbers,square}
+
+\newcommand{\method}{ZS-N2N}
+\newcommand{\mse}{\operatorname{MSE}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\R}{\mathbb{R}}
+\graphicspath{{../figures/}}
+
+\title{Single-Image Denoising with a 2-Layer Network\\
+  \large CSE 455 Final Project Report}
+\author{Chang Liu \quad Charlie Chen \quad Harry Lu \quad Yuye Chen\\
+  University of Washington}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\input{abstract_text.tex}
+\end{abstract}
+
+\section{Introduction}
+
+Image denoising aims to recover useful content from an observation corrupted by noise. Removing noise can also blur edges or erase texture, so a smoother output is not necessarily more accurate. We consider the setting where only one noisy image is available. Without a clean target or a second observation of the scene, learning must rely on information within that image.
+
+We study Zero-Shot Noise2Noise (\method)~\cite{mansour2023zero}, which constructs two downsampled views of a noisy image and fits a small convolutional network to them. Here, ``zero-shot'' means that no separate training dataset is needed. Each new image still requires optimization, which must be included when measuring the cost of denoising.
+
+Our project independently implements the paper's CNN and training objective in PyTorch. We examine image quality under Gaussian and Poisson noise, the contribution of the consistency loss, and the effect of optimization length on quality and runtime. PSNR and SSIM provide numerical comparisons, while matched crops show changes in edges, texture, and remaining noise.
+
+Clean images are used to generate synthetic noise and score the outputs; they are excluded from the network's training objective. Settings are selected on a separate development set and frozen for testing. Gaussian and bilateral filters provide practical baselines. Our conclusions concern these comparisons and the reproduced method's behavior, rather than a new architecture or a claim of state-of-the-art performance.
+
+\paragraph{Proposed team responsibilities.}
+Chang Liu will cover background and data; Charlie Chen, the method and implementation; Harry Lu, quantitative evaluation and figures; and Yuye Chen, ablations, limitations, and presentation integration. These proposed assignments await team confirmation of actual completed contributions.
+
+\section{Related Work}
+
+Noise2Noise learns image restoration from noisy training targets~\cite{lehtinen2018noise2noise}. Under squared error, a noisy target preserves the population objective's minimizer when its relevant conditional expectation matches the clean target. Independently corrupted observations of one scene can satisfy this condition. \method{} draws on this idea but constructs an approximate pair from one observation, avoiding the need to acquire two images of the same scene.
+
+Noise2Void predicts a pixel from its surroundings while hiding that pixel during training~\cite{krull2019noise2void}. This blind spot prevents direct copying of the target. The method relies on predictable image structure and conditionally independent pixel noise. Although paired observations are unnecessary, a collection of noisy training images can still be used, unlike the per-test-image fitting considered here.
+
+Deep Image Prior fits a randomly initialized convolutional generator to one corrupted image~\cite{ulyanov2018deep}. Its architecture and optimization trajectory favor some image structures over others, but continued optimization can eventually fit the corruption. This motivates attention to stopping time. Our iteration study addresses a similar practical concern, although \method{} uses a different input and objective.
+
+Self2Self uses Bernoulli sampling and dropout to train on one noisy image, then averages predictions to produce its output~\cite{quan2020self2self}. Its sampling and averaging stages illustrate why runtime should include the complete denoising process. We discuss these neural approaches as related work; they are outside our implemented baseline set.
+
+\method{} combines paired downsampling, residual prediction, and a loss connecting denoising at full and reduced resolution~\cite{mansour2023zero}. Its network has two $3\times3$ convolutions and a $1\times1$ output convolution, explaining the ``2-Layer Network'' title. The paired views depend on local image similarity and the noise assumptions discussed below.
+
+\section{Method}
+\label{sec:method}
+
+\subsection{Learning from one observation}
+
+Let $y=x+\varepsilon\in\R^{H\times W\times3}$ be an observed RGB image with unknown clean signal $x$. The denoising function estimates $x$ from $y$ alone, creating a fresh network and optimizer for each input. No weights are transferred between scenes or noise conditions.
+
+The method assumes conditionally zero-mean noise, independence across pixels, and local similarity of clean values. Independence provides different noise realizations in disjoint pixel groups; local similarity makes their clean content approximately match. This approximation can fail at sharp edges or fine textures, where nearby pixels may represent different structures.
+
+To see the role of independence, consider predicting one view from the other while holding the clean scene fixed. The target contains its clean signal plus zero-mean noise independent of the input view. Expanding the expected squared error eliminates the cross term involving that target noise, leaving a clean-target error plus a constant. The noisy target can therefore supervise the prediction. However, this argument concerns the clean signal of the target view. Recovering the input view's clean signal also requires the two downsampled clean images to be sufficiently similar.
+
+\subsection{Fixed paired downsampling}
+
+Two fixed channel-wise operators average opposite corners of each non-overlapping $2\times2$ block:
+\begin{equation}
+ K_1=\begin{bmatrix}0&1/2\\1/2&0\end{bmatrix},
+ \qquad
+ K_2=\begin{bmatrix}1/2&0\\0&1/2\end{bmatrix},
+ \qquad a=D_1(y),\quad b=D_2(y).
+ \label{eq:downsample}
+\end{equation}
+Both operators have stride two, giving $a,b\in\R^{H/2\times W/2\times3}$. We implement them with strided slices and arithmetic means, equivalent to fixed convolutions without padding or channel mixing. All evaluation crops have even dimensions, so no unmatched row or column is dropped.
+
+For independent Gaussian pixel noise with variance $\sigma^2$, averaging two pixels gives each view noise variance $\sigma^2/2$. The views use disjoint pixels, so their noise remains independent. Their clean parts $D_1(x)$ and $D_2(x)$ can still differ, especially around texture and boundaries within a block.
+
+\subsection{Residual network}
+
+The network $f_\theta$ predicts a residual interpreted as noise. We define the denoising map as
+\begin{equation}
+ g_\theta(z)=z-f_\theta(z).
+ \label{eq:residual-output}
+\end{equation}
+The fully convolutional network processes both reduced and full-resolution images. It has no pooling, normalization, dropout, or fully connected layers. Its linear output leaves predicted residuals and reconstructed pixels unconstrained.
+
+Two successive spatial convolutions give an interior output pixel a $5\times5$ receptive field in the input supplied to the network. The final $1\times1$ convolution mixes features across channels without enlarging that field. Shared convolution weights allow information from many image locations to influence this small local predictor during fitting.
+
+Table~\ref{tab:network} specifies the architecture. Hidden width, activation, biases, initialization, and padding are our declared choices, since the paper text leaves these details to a separate demonstration notebook that we did not use. We use PyTorch's default convolution initialization and zero padding for the spatial layers.
+
+\begin{table}[t]
+\centering
+\caption{Implemented RGB noise predictor. The two $3\times3$ stages each have a LeakyReLU with negative slope 0.2; the output stage has no activation. All convolutions include a bias.}
+\label{tab:network}
+\begin{tabular}{lcccc}
+\toprule
+Stage & Channels & Kernel & Padding & Parameters\\
+\midrule
+Spatial convolution 1 & $3\to48$ & $3\times3$ & 1 & 1,344\\
+Spatial convolution 2 & $48\to48$ & $3\times3$ & 1 & 20,784\\
+Output convolution & $48\to3$ & $1\times1$ & 0 & 147\\
+\midrule
+Total & & & & 22,275\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Residual and consistency objectives}
+
+For matching arrays with $N$ scalar elements, write $\mse(u,v)=\lVert u-v\rVert_2^2/N$. The symmetric residual objective trains each view toward the other:
+\begin{equation}
+ \mathcal L_{\mathrm{res}}(\theta)
+ =\tfrac12\left[\mse\!\left(g_\theta(a),b\right)
+ +\mse\!\left(g_\theta(b),a\right)\right].
+ \label{eq:loss-res}
+\end{equation}
+Both directions use the same network parameters, and neither requires the true corruption.
+
+The consistency objective relates full-resolution denoising to denoising after downsampling:
+\begin{equation}
+ \mathcal L_{\mathrm{cons}}(\theta)
+ =\tfrac12\sum_{i=1}^{2}
+ \mse\!\left(g_\theta(D_i(y)),D_i(g_\theta(y))\right).
+ \label{eq:loss-cons}
+\end{equation}
+The two arguments apply denoising and downsampling in opposite orders. Their agreement constrains behavior across resolutions and introduces the full-resolution input during optimization. Gradients pass through both network-dependent arguments, including $D_i(g_\theta(y))$.
+
+This term matters because the residual objective directly supervises only the reduced images. Those views contain averaged noise and have a different spatial scale from the final input. Consistency encourages a full-resolution estimate whose downsampled version agrees with the estimates used in the residual objective. It supplies no clean target and does not require exact agreement at every training step.
+
+The full objective is
+\begin{equation}
+ \mathcal L(\theta)=\mathcal L_{\mathrm{res}}(\theta)
+ +\beta\mathcal L_{\mathrm{cons}}(\theta),
+ \qquad \hat x=g_{\hat\theta}(y),
+ \label{eq:loss-total}
+\end{equation}
+with $\beta=1$ in the primary method and $\beta=0$ in the ablation. We use mean squared errors in place of the paper's summed squared norms. All four residual arrays have the same shape, so this introduces a common scaling while preserving their relative weights. Our learning rate is specified for this reduction.
+
+\subsection{Per-image optimization}
+
+The frozen primary configuration uses Adam with default moment coefficients and 1,000 updates at learning rate $10^{-3}$. The implementation's first scheduled decay occurs after update 1,000, so it does not affect the primary predictions. Width 48 and the other architecture settings remain fixed across all conditions.
+
+We record post-update outputs and losses at steps 100, 250, 500, and 1,000, and always report the last output as the final prediction. Clean-image scores are calculated afterward and never choose an image's stopping point. The no-consistency variant also omits the full-resolution forward pass required by Eq.~\eqref{eq:loss-cons} during ordinary updates, which can affect runtime.
+
+Checkpoints from one fit share the same corruption, initialization, and preceding updates. Their score differences therefore describe progress along a single trajectory. A lower training loss alone cannot establish better reconstruction, since the losses use noisy views and the network can fit structures that do not belong to the clean image.
+
+\section{Experimental Setup}
+\label{sec:setup}
+
+\subsection{Data and image handling}
+
+The test set is the complete Kodak24 suite, files \texttt{kodim01.png} through \texttt{kodim24.png}.\footnote{Publisher image page: \url{https://r0k.us/graphics/kodak/}.} We decode RGB, convert to float32 by division by 255, and take one centered $256\times256$ crop without resizing. This matches the paper's crop size~\cite{mansour2023zero}. Our results describe these crops rather than the original $768\times512$ or portrait-oriented full images.
+
+Development uses Berkeley training images~\cite{martin2001database} 159029, 20008, 155060, 286092, 100075, and 61060.\footnote{The first six entries on the publisher's training list: \url{https://www2.eecs.berkeley.edu/Research/Projects/CS/vision/bsds/BSDS300/html/dataset/images/color/train-001-025.html}.} These fixed IDs receive the same center crop and do not overlap Kodak24. They support baseline tuning and runtime decisions; they are not used for network pretraining.
+
+Data manifests preserve source URLs, dimensions, and SHA-256 hashes. Each case records its crop coordinates and verifies the source image. Download and usage information accompany the code; raw source images remain outside the submission.
+
+\subsection{Synthetic noise and fixed cases}
+
+For a normalized clean image $x\in[0,1]^{256\times256\times3}$, the Gaussian observations are
+\begin{equation}
+ y=x+\frac{\sigma}{255}z,
+ \qquad z_{hwc}\overset{\mathrm{iid}}{\sim}\mathcal N(0,1),
+ \qquad \sigma\in\{10,25,50\}.
+ \label{eq:gaussian-noise}
+\end{equation}
+Poisson observations are generated independently at each pixel and channel as
+\begin{equation}
+ y_{hwc}=\frac{p_{hwc}}{\lambda},
+ \qquad p_{hwc}\sim\operatorname{Poisson}(\lambda x_{hwc}),
+ \qquad \lambda\in\{10,25,50\}.
+ \label{eq:poisson-noise}
+\end{equation}
+Poisson observations satisfy $\E[y_{hwc}\mid x]=x_{hwc}$ and $\operatorname{Var}(y_{hwc}\mid x)=x_{hwc}/\lambda$. Noise is signal dependent and decreases as $\lambda$ increases, opposite to the severity ordering of Gaussian $\sigma$.
+
+For example, at $\lambda=25$, a clean value of 0.25 has noise standard deviation 0.1, whereas a value of 1 has standard deviation 0.2. A black pixel stays exactly zero in this model. Thus a shared Poisson setting can produce different average corruption levels across images. Gaussian and Poisson rows should be interpreted within their own noise definitions.
+
+Noisy inputs and denoised outputs remain unclipped floating-point arrays. This preserves the generated noise distribution, including values outside $[0,1]$. Only display images are clipped and quantized. We perform no image-specific min--max rescaling.
+
+Each image and condition uses seed label 0. Stable hashes of the case identifiers determine separate noise and network initialization seeds. Methods share the identical noisy array, and paired consistency ablations share initialization seeds. With one realization per case, variation across scenes does not measure sensitivity to noise or initialization seeds.
+
+\subsection{Baseline selection}
+
+We compare the noisy input, Gaussian filtering, bilateral filtering, and \method. Gaussian filtering uses SciPy independently per color channel. Bilateral filtering~\cite{tomasi1998bilateral} uses scikit-image's RGB color axis and 10,000 color-weight bins. The boundary modes are SciPy's \texttt{mirror} and scikit-image's \texttt{reflect}, both reflecting without repeating the edge sample. Outputs remain float32.
+
+The Gaussian filter averages nearby pixels using weights determined only by spatial distance. Increasing its width reduces random fluctuations but can blur narrow structures. The bilateral filter also accounts for color differences, reducing the contribution of neighbors whose appearance differs from the center pixel. Its spatial and color scales control this tradeoff. These filters make it possible to check whether the time spent fitting a network produces a useful improvement over inexpensive local smoothing.
+
+Gaussian spatial standard deviations are selected from $\{0.5,0.8,1.2,1.6\}$ pixels. Bilateral candidates combine spatial values $\{1,2,3\}$ with normalized color values $\{0.03,0.06,0.12,0.24\}$. For each noise condition, we maximize mean raw PSNR over the six development images and freeze the choice. These are condition-tuned classical baselines; the network uses one common configuration.
+
+\subsection{Budget choice and ablations}
+
+The frozen protocol specifies 1,000 steps and one seed matrix. Before testing, a pilot on Berkeley image 159029 gained 0.1083~dB between 1,000 and 2,000 steps at a further cost of 14.4 seconds. We therefore chose 1,000 steps as a practical budget. This single pilot does not establish an optimal stopping time across all scenes.
+
+Consistency ablations use fixed Kodak IDs 01, 04, 07, 10, 13, 16, 19, and 22, with Gaussian $\sigma=25$ and Poisson $\lambda=25$. Only $\beta$ changes from one to zero. Full-loss references come from the main runs. The four checkpoints compare progress along the same optimization schedule.
+
+\begin{table}[t]
+\centering
+\caption{Completed fits in the frozen one-seed protocol. Each case passed the independent output audit.}
+\label{tab:protocol}
+\begin{tabular}{p{2.65in}rr}
+\toprule
+Experiment & Cases & Updates per fit\\
+\midrule
+Main: 24 images, six noise settings & 144 & 1,000\\
+No consistency: eight images, two settings & 16 & 1,000\\
+Correlated noise: eight images, three nonzero weights & 24 & 1,000\\
+\midrule
+Main and consistency ablation & 160 & \\
+Total & 184 & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Controlled correlated-noise extension}
+
+The extension varies spatial correlation at fixed marginal variance. For independent white Gaussian fields $z_1,z_2$, define
+\begin{equation}
+ \varepsilon_\rho=\frac{25}{255}\left[
+ \sqrt{1-\rho}\,z_1+\sqrt{\rho}\,\frac{k*z_2}{\lVert k\rVert_2}
+ \right],
+ \qquad
+ k=\frac1{16}\begin{bmatrix}1&2&1\\2&4&2\\1&2&1\end{bmatrix}.
+ \label{eq:correlated}
+\end{equation}
+We use $\rho\in\{0,0.25,0.5,1\}$ on the same eight images. Here $\rho$ is the filtered field's fraction of total noise variance; adjacent horizontal or vertical correlation equals $2\rho/3$. Valid convolution on a larger noise canvas preserves the same theoretical variance at the boundaries. Channels remain independent.
+
+Random fields are reused across weights, and $\rho=0$ exactly recovers the main Gaussian $\sigma=25$ case. We do not normalize individual realizations to a measured variance. Baseline settings remain those tuned for independent Gaussian noise, making this a controlled test of sensitivity to correlation.
+
+\subsection{Quality metrics and timing}
+
+PSNR is computed from the RGB mean squared error with intensity range one:
+\begin{equation}
+ \operatorname{PSNR}(x,\hat x)
+ =-10\log_{10}\left(\frac1{3HW}
+ \sum_{h,w,c}(x_{hwc}-\hat x_{hwc})^2\right).
+ \label{eq:psnr}
+\end{equation}
+We accumulate errors in float64 and average per-image PSNR values in decibels. SSIM uses RGB, range one, Gaussian window weights with standard deviation 1.5, and population covariance.\footnote{SSIM settings follow the \href{https://scikit-image.org/docs/stable/api/skimage.metrics.html\#skimage.metrics.structural_similarity}{scikit-image documentation}.} We retain the library's window handling without an additional border crop. All methods share these conventions.
+
+The computer has an Apple M4 Max, 36~GiB unified memory, and 14 logical CPU cores. The network runs on PyTorch MPS and classical filters on the CPU. We record device and software versions and perform a short development-image warm-up outside case timings. MPS is seeded without assuming bitwise determinism.
+
+Network timings include seeding, model and optimizer creation, device transfers, updates, four checkpoint extractions, and output retrieval. MPS work is synchronized before the timer stops. Baseline timings include their filter calls. Both exclude decoding, noise generation, metrics, and file writing. The backend difference and checkpoint overhead should be considered when interpreting these practical processing times.
+
+The saved ledger includes configuration and source hashes, seeds, crop coordinates, scores, timings, and completion status. Float inputs and outputs are retained for inspection. Resuming verifies the frozen configuration and skips only matching completed cases; failures remain recorded.
+
+\input{results_text.tex}
+
+\bibliographystyle{plain}
+\bibliography{references}
+
+\end{document}

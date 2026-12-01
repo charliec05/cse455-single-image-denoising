@@ -1,0 +1,93 @@
+{
+  "case_id": "ablation_kodim13_gaussian-25_s0_rho0",
+  "stage": "ablation",
+  "dataset": "kodak24",
+  "image_id": "kodim13",
+  "source_sha256": "bc34a3ce58dea09dce1704c997171602de90cb34d0c8503a988b77f473d39b08",
+  "source_url": "https://r0k.us/graphics/kodak/kodak/kodim13.png",
+  "crop": {
+    "top": 128,
+    "left": 256,
+    "height": 256,
+    "width": 256
+  },
+  "noise": "gaussian",
+  "level": 25,
+  "rho": 0,
+  "seed_label": 0,
+  "noise_seed": 986168775,
+  "init_seed": 2003249368,
+  "config_sha256": "9e5e763dc20d4e7deb561acd9fa4cf9e75901ad385c893173644c584d19cdda8",
+  "noisy_sha256": "40370f41e11d2b9f43c0371a326114a963cff9642f0c6937375fe55779ad64c5",
+  "scores": [
+    {
+      "method": "no_consistency",
+      "psnr": 26.25310215887653,
+      "ssim": 0.7679455536531344,
+      "seconds": 7.170708541991189,
+      "device": "mps",
+      "step": 1000
+    }
+  ],
+  "checkpoints": [
+    {
+      "method": "no_consistency",
+      "step": 100,
+      "seconds": 0.5392252090387046,
+      "loss": 0.007975144311785698,
+      "residual_loss": 0.007975144311785698,
+      "consistency_loss": 0.0,
+      "learning_rate": 0.001,
+      "psnr": 26.074822077334986,
+      "ssim": 0.7695832064100198
+    },
+    {
+      "method": "no_consistency",
+      "step": 250,
+      "seconds": 1.5714333339128643,
+      "loss": 0.00778642762452364,
+      "residual_loss": 0.00778642762452364,
+      "consistency_loss": 0.0,
+      "learning_rate": 0.001,
+      "psnr": 26.34127127621333,
+      "ssim": 0.7772147132317834
+    },
+    {
+      "method": "no_consistency",
+      "step": 500,
+      "seconds": 3.35119566693902,
+      "loss": 0.007701984606683254,
+      "residual_loss": 0.007701984606683254,
+      "consistency_loss": 0.0,
+      "learning_rate": 0.001,
+      "psnr": 26.373351118858128,
+      "ssim": 0.7742063484582714
+    },
+    {
+      "method": "no_consistency",
+      "step": 1000,
+      "seconds": 7.1703816670924425,
+      "loss": 0.007542804814875126,
+      "residual_loss": 0.007542804814875126,
+      "consistency_loss": 0.0,
+      "learning_rate": 0.0005,
+      "psnr": 26.25310215887653,
+      "ssim": 0.7679455536531344
+    }
+  ],
+  "network": {
+    "steps": 1000,
+    "learning_rate": 0.001,
+    "hidden_channels": 48,
+    "negative_slope": 0.2,
+    "lr_step": 1000,
+    "lr_gamma": 0.5,
+    "consistency_weight": 0.0,
+    "seed": 2003249368,
+    "device": "mps",
+    "deterministic": true
+  },
+  "parameter_count": 22275,
+  "arrays_path": "results/kodak24-v1/arrays/ablation_kodim13_gaussian-25_s0_rho0.npz",
+  "status": "completed"
+}

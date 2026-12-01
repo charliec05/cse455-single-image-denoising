@@ -1,0 +1,124 @@
+{
+  "case_id": "main_kodim10_poisson-25_s0_rho0",
+  "stage": "main",
+  "dataset": "kodak24",
+  "image_id": "kodim10",
+  "source_sha256": "9dfb70f5867c29ff9ed6313683f19b3d867849e40fbc0c4c54a4a89df341cf23",
+  "source_url": "https://r0k.us/graphics/kodak/kodak/kodim10.png",
+  "crop": {
+    "top": 256,
+    "left": 128,
+    "height": 256,
+    "width": 256
+  },
+  "noise": "poisson",
+  "level": 25,
+  "rho": 0,
+  "seed_label": 0,
+  "noise_seed": 2566589685,
+  "init_seed": 40248458,
+  "config_sha256": "9e5e763dc20d4e7deb561acd9fa4cf9e75901ad385c893173644c584d19cdda8",
+  "noisy_sha256": "a092b8458f05edc5c044343cf700aec20c3de5f392a5792eab0f3ef1541b42bd",
+  "scores": [
+    {
+      "method": "noisy",
+      "psnr": 16.990265239224204,
+      "ssim": 0.1133076063753339,
+      "seconds": 0.0,
+      "device": "cpu",
+      "step": 0
+    },
+    {
+      "method": "gaussian",
+      "psnr": 28.290006034384145,
+      "ssim": 0.6091765859226528,
+      "seconds": 0.0046177092008292675,
+      "device": "cpu",
+      "step": 0,
+      "parameters": {
+        "sigma_spatial": 1.2
+      }
+    },
+    {
+      "method": "bilateral",
+      "psnr": 27.684788794181724,
+      "ssim": 0.5693529081587334,
+      "seconds": 0.2835298751015216,
+      "device": "cpu",
+      "step": 0,
+      "parameters": {
+        "sigma_spatial": 2,
+        "sigma_color": 0.12
+      }
+    },
+    {
+      "method": "zsn2n",
+      "psnr": 29.33450408616228,
+      "ssim": 0.6757105941925697,
+      "seconds": 15.076885916059837,
+      "device": "mps",
+      "step": 1000
+    }
+  ],
+  "checkpoints": [
+    {
+      "method": "zsn2n",
+      "step": 100,
+      "seconds": 1.3826908750925213,
+      "loss": 0.011384896002709866,
+      "residual_loss": 0.011038940399885178,
+      "consistency_loss": 0.00034595534089021385,
+      "learning_rate": 0.001,
+      "psnr": 28.52226480526531,
+      "ssim": 0.6114615506537734
+    },
+    {
+      "method": "zsn2n",
+      "step": 250,
+      "seconds": 3.4503377499058843,
+      "loss": 0.011233683675527573,
+      "residual_loss": 0.010922962799668312,
+      "consistency_loss": 0.0003107206430286169,
+      "learning_rate": 0.001,
+      "psnr": 29.020118692047802,
+      "ssim": 0.6428744135916103
+    },
+    {
+      "method": "zsn2n",
+      "step": 500,
+      "seconds": 6.946688999887556,
+      "loss": 0.011108274571597576,
+      "residual_loss": 0.010809206403791904,
+      "consistency_loss": 0.0002990681095980108,
+      "learning_rate": 0.001,
+      "psnr": 29.408420754965192,
+      "ssim": 0.6648100034985412
+    },
+    {
+      "method": "zsn2n",
+      "step": 1000,
+      "seconds": 15.076751874992624,
+      "loss": 0.011063562706112862,
+      "residual_loss": 0.010774391703307629,
+      "consistency_loss": 0.0002891714684665203,
+      "learning_rate": 0.0005,
+      "psnr": 29.33450408616228,
+      "ssim": 0.6757105941925697
+    }
+  ],
+  "network": {
+    "steps": 1000,
+    "learning_rate": 0.001,
+    "hidden_channels": 48,
+    "negative_slope": 0.2,
+    "lr_step": 1000,
+    "lr_gamma": 0.5,
+    "consistency_weight": 1.0,
+    "seed": 40248458,
+    "device": "mps",
+    "deterministic": true
+  },
+  "parameter_count": 22275,
+  "arrays_path": "results/kodak24-v1/arrays/main_kodim10_poisson-25_s0_rho0.npz",
+  "status": "completed"
+}

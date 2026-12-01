@@ -1,0 +1,219 @@
+{
+  "run_id": "kodak24-v1",
+  "started_utc": "2026-12-01T05:52:26Z",
+  "config_sha256": "9e5e763dc20d4e7deb561acd9fa4cf9e75901ad385c893173644c584d19cdda8",
+  "protocol": {
+    "run_id": "kodak24-v1",
+    "crop_size": 256,
+    "seed_labels": [
+      0
+    ],
+    "conditions": [
+      [
+        "gaussian",
+        10
+      ],
+      [
+        "gaussian",
+        25
+      ],
+      [
+        "gaussian",
+        50
+      ],
+      [
+        "poisson",
+        10
+      ],
+      [
+        "poisson",
+        25
+      ],
+      [
+        "poisson",
+        50
+      ]
+    ],
+    "network": {
+      "steps": 1000,
+      "learning_rate": 0.001,
+      "hidden_channels": 48,
+      "negative_slope": 0.2,
+      "lr_step": 1000,
+      "lr_gamma": 0.5,
+      "consistency_weight": 1.0,
+      "device": "mps",
+      "deterministic": true
+    },
+    "checkpoints": [
+      100,
+      250,
+      500,
+      1000
+    ],
+    "gaussian_grid": [
+      0.5,
+      0.8,
+      1.2,
+      1.6
+    ],
+    "bilateral_spatial_grid": [
+      1,
+      2,
+      3
+    ],
+    "bilateral_color_grid": [
+      0.03,
+      0.06,
+      0.12,
+      0.24
+    ],
+    "ablation_ids": [
+      "kodim01",
+      "kodim04",
+      "kodim07",
+      "kodim10",
+      "kodim13",
+      "kodim16",
+      "kodim19",
+      "kodim22"
+    ],
+    "ablation_conditions": [
+      [
+        "gaussian",
+        25
+      ],
+      [
+        "poisson",
+        25
+      ]
+    ],
+    "correlation_rhos": [
+      0.25,
+      0.5,
+      1.0
+    ],
+    "metric_outputs": "unclipped_float",
+    "selection_note": "1000 steps selected before test evaluation: the recorded Berkeley development pilot improved 0.1083 dB from 1000 to 2000 steps while taking another 14.4 seconds. One full noise-seed matrix and fixed eight-image ablations were chosen from the measured compute cost, without examining test scores."
+  },
+  "baseline_settings": {
+    "protocol_sha256": "277daf190a95daac22e2787827b2034d68b8f7a0a74c731cc162fb4300f4bb0e",
+    "selection": "maximum mean raw PSNR over six fixed Berkeley development images, per condition",
+    "settings": {
+      "gaussian-10": {
+        "gaussian": {
+          "parameters": {
+            "sigma_spatial": 0.5
+          },
+          "dev_mean_psnr": 30.81478947049405
+        },
+        "bilateral": {
+          "parameters": {
+            "sigma_spatial": 3,
+            "sigma_color": 0.03
+          },
+          "dev_mean_psnr": 31.357598088329
+        }
+      },
+      "gaussian-25": {
+        "gaussian": {
+          "parameters": {
+            "sigma_spatial": 0.8
+          },
+          "dev_mean_psnr": 26.619376905187
+        },
+        "bilateral": {
+          "parameters": {
+            "sigma_spatial": 2,
+            "sigma_color": 0.06
+          },
+          "dev_mean_psnr": 26.425509415985843
+        }
+      },
+      "gaussian-50": {
+        "gaussian": {
+          "parameters": {
+            "sigma_spatial": 1.6
+          },
+          "dev_mean_psnr": 24.183394906029573
+        },
+        "bilateral": {
+          "parameters": {
+            "sigma_spatial": 2,
+            "sigma_color": 0.12
+          },
+          "dev_mean_psnr": 22.85627833353385
+        }
+      },
+      "poisson-10": {
+        "gaussian": {
+          "parameters": {
+            "sigma_spatial": 1.6
+          },
+          "dev_mean_psnr": 23.846238483469516
+        },
+        "bilateral": {
+          "parameters": {
+            "sigma_spatial": 2,
+            "sigma_color": 0.24
+          },
+          "dev_mean_psnr": 21.97767602776965
+        }
+      },
+      "poisson-25": {
+        "gaussian": {
+          "parameters": {
+            "sigma_spatial": 1.2
+          },
+          "dev_mean_psnr": 25.313655547738488
+        },
+        "bilateral": {
+          "parameters": {
+            "sigma_spatial": 2,
+            "sigma_color": 0.12
+          },
+          "dev_mean_psnr": 24.012666138326917
+        }
+      },
+      "poisson-50": {
+        "gaussian": {
+          "parameters": {
+            "sigma_spatial": 0.8
+          },
+          "dev_mean_psnr": 26.643794738733927
+        },
+        "bilateral": {
+          "parameters": {
+            "sigma_spatial": 2,
+            "sigma_color": 0.06
+          },
+          "dev_mean_psnr": 26.04961270659574
+        }
+      }
+    }
+  },
+  "source_sha256": {
+    "scripts/run_experiments.py": "e21c469209bb33c8c741c568e687799292e70a381a1bd0d998554b6bf2da426d",
+    "src/zsn2n/__init__.py": "4ddbb9a15daaa5171425edcadea589bab11680a731a718e4bd3b719d69e59f26",
+    "src/zsn2n/baselines.py": "932e4a83ea9dc1d98c26cae033ecce8f4b7db6897fb4ca70ebff7d35d1a9d990",
+    "src/zsn2n/data.py": "7eb380b83520132d9d4ef1bc3eb62103a27d16d7718fa301b688f11dd461b480",
+    "src/zsn2n/denoise.py": "70a713b052475b135125ae502fcf35750528a1ede63bb4a30a1268b6dc6af70a",
+    "src/zsn2n/metrics.py": "8ad1ef4a411dce519b51ae70d12344d029a733ee261056ac6deef6e37fe0046b",
+    "src/zsn2n/model.py": "12867ca3ee6963a59543749127cb974cd7a321483fa86c8a387cfcc1c37974fe"
+  },
+  "git_revision": "60d62b256fe6bc4669426dc2122bbe9e3d8947e4",
+  "hardware": "Apple M4 Max; 36 GiB unified memory; 14 logical CPU cores",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.12.13",
+  "versions": {
+    "torch": "2.15.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "scikit-image": "0.26.0",
+    "pillow": "13.0.0"
+  },
+  "torch_threads": 10,
+  "warmup": "10 development-image steps per process, outside recorded times",
+  "timing": "Network: initialization, transfer, optimization, checkpoint extraction and final inference on MPS, synchronized. Baselines: filtering on CPU. Excludes decoding, noise, metrics, and saving. No concurrent GPU jobs.",
+  "metric_convention": "RGB, float outputs without clipping; range 1; SSIM Gaussian sigma 1.5, population covariance"
+}

@@ -1,0 +1,114 @@
+{
+  "median": {
+    "case_id": "main_kodim06_gaussian-25_s0_rho0",
+    "image_id": "kodim06",
+    "noise": "gaussian",
+    "level": 25,
+    "selection": "lower median",
+    "ranked_by": "ZS-N2N minus Gaussian filter PSNR across all 24 Gaussian sigma25 test cases",
+    "delta_psnr": 2.4333535293793567,
+    "detail_crop": {
+      "top": 80,
+      "left": 80,
+      "height": 96,
+      "width": 96
+    },
+    "scores": {
+      "noisy": {
+        "method": "noisy",
+        "psnr": 20.194616384527887,
+        "ssim": 0.5388763917570185,
+        "seconds": 0.0,
+        "device": "cpu",
+        "step": 0
+      },
+      "gaussian": {
+        "method": "gaussian",
+        "psnr": 24.725610056690602,
+        "ssim": 0.6724679277422148,
+        "seconds": 0.002671249909326434,
+        "device": "cpu",
+        "step": 0,
+        "parameters": {
+          "sigma_spatial": 0.8
+        }
+      },
+      "bilateral": {
+        "method": "bilateral",
+        "psnr": 24.530494507333202,
+        "ssim": 0.6543089909996118,
+        "seconds": 0.21689341706223786,
+        "device": "cpu",
+        "step": 0,
+        "parameters": {
+          "sigma_spatial": 2,
+          "sigma_color": 0.06
+        }
+      },
+      "zsn2n": {
+        "method": "zsn2n",
+        "psnr": 27.15896358606996,
+        "ssim": 0.8182575238587514,
+        "seconds": 18.07329187495634,
+        "device": "mps",
+        "step": 1000
+      }
+    }
+  },
+  "worst": {
+    "case_id": "main_kodim14_gaussian-25_s0_rho0",
+    "image_id": "kodim14",
+    "noise": "gaussian",
+    "level": 25,
+    "selection": "minimum",
+    "ranked_by": "ZS-N2N minus Gaussian filter PSNR across all 24 Gaussian sigma25 test cases",
+    "delta_psnr": 1.2351504912681364,
+    "detail_crop": {
+      "top": 80,
+      "left": 80,
+      "height": 96,
+      "width": 96
+    },
+    "scores": {
+      "noisy": {
+        "method": "noisy",
+        "psnr": 20.162968823264343,
+        "ssim": 0.47722082729475984,
+        "seconds": 0.0,
+        "device": "cpu",
+        "step": 0
+      },
+      "gaussian": {
+        "method": "gaussian",
+        "psnr": 25.583480264927626,
+        "ssim": 0.7219202870444333,
+        "seconds": 0.005791208008304238,
+        "device": "cpu",
+        "step": 0,
+        "parameters": {
+          "sigma_spatial": 0.8
+        }
+      },
+      "bilateral": {
+        "method": "bilateral",
+        "psnr": 24.203451497280348,
+        "ssim": 0.6727384217319381,
+        "seconds": 0.22481099981814623,
+        "device": "cpu",
+        "step": 0,
+        "parameters": {
+          "sigma_spatial": 2,
+          "sigma_color": 0.06
+        }
+      },
+      "zsn2n": {
+        "method": "zsn2n",
+        "psnr": 26.818630756195763,
+        "ssim": 0.770394283219391,
+        "seconds": 19.31776775000617,
+        "device": "mps",
+        "step": 1000
+      }
+    }
+  }
+}

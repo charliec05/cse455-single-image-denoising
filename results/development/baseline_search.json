@@ -1,0 +1,7922 @@
+[
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 340751501,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.5
+    },
+    "psnr": 30.25430942907567,
+    "ssim": 0.9008830471517445,
+    "seconds": 0.001947958953678608
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 340751501,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.8
+    },
+    "psnr": 27.45291378062391,
+    "ssim": 0.8792094206010587,
+    "seconds": 0.0018960421439260244
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 340751501,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.2
+    },
+    "psnr": 24.801481861963563,
+    "ssim": 0.7880440704885839,
+    "seconds": 0.00250187492929399
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 340751501,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.6
+    },
+    "psnr": 23.285725849772838,
+    "ssim": 0.7012209907701484,
+    "seconds": 0.0027198749594390392
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 340751501,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.03
+    },
+    "psnr": 28.282119600417694,
+    "ssim": 0.868858785563457,
+    "seconds": 0.03451591590419412
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 340751501,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.06
+    },
+    "psnr": 24.55443914428017,
+    "ssim": 0.736189777591688,
+    "seconds": 0.03625679202377796
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 340751501,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.12
+    },
+    "psnr": 21.205997012651302,
+    "ssim": 0.5548859644534968,
+    "seconds": 0.035765874898061156
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 340751501,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.24
+    },
+    "psnr": 19.612778129105948,
+    "ssim": 0.4482651027352467,
+    "seconds": 0.035364917013794184
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 340751501,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.03
+    },
+    "psnr": 29.598746317783913,
+    "ssim": 0.8969851443772295,
+    "seconds": 0.13004533294588327
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 340751501,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.06
+    },
+    "psnr": 25.575476152564068,
+    "ssim": 0.7859107902109118,
+    "seconds": 0.12024887488223612
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 340751501,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.12
+    },
+    "psnr": 21.58618082263969,
+    "ssim": 0.5745035263189521,
+    "seconds": 0.11723520886152983
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 340751501,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.24
+    },
+    "psnr": 19.363438799954118,
+    "ssim": 0.39908955623308046,
+    "seconds": 0.11449029203504324
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 340751501,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.03
+    },
+    "psnr": 29.74082013427587,
+    "ssim": 0.904108650118895,
+    "seconds": 0.24923958303406835
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 340751501,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.06
+    },
+    "psnr": 25.46496271303417,
+    "ssim": 0.803712603385204,
+    "seconds": 0.2327991658821702
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 340751501,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.12
+    },
+    "psnr": 21.142589052636367,
+    "ssim": 0.5833701273732593,
+    "seconds": 0.2687854589894414
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 340751501,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.24
+    },
+    "psnr": 18.64277816149269,
+    "ssim": 0.37157124913610035,
+    "seconds": 0.28206704114563763
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 2676853367,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.5
+    },
+    "psnr": 31.28674481841427,
+    "ssim": 0.7407188569214266,
+    "seconds": 0.003331958083435893
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 2676853367,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.8
+    },
+    "psnr": 31.077309294350144,
+    "ssim": 0.8408430250342409,
+    "seconds": 0.0030016659293323755
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 2676853367,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.2
+    },
+    "psnr": 28.98501508136153,
+    "ssim": 0.8190347522036312,
+    "seconds": 0.003608166007325053
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 2676853367,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.6
+    },
+    "psnr": 27.663356915762346,
+    "ssim": 0.7805505542213557,
+    "seconds": 0.0024269588757306337
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 2676853367,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.03
+    },
+    "psnr": 31.14218819314224,
+    "ssim": 0.8038835749056092,
+    "seconds": 0.041069708997383714
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 2676853367,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.06
+    },
+    "psnr": 28.29612267613119,
+    "ssim": 0.7041005746743245,
+    "seconds": 0.04013512493111193
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 2676853367,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.12
+    },
+    "psnr": 25.80627397746515,
+    "ssim": 0.6167293775681605,
+    "seconds": 0.03691766713745892
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 2676853367,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.24
+    },
+    "psnr": 24.39717426379704,
+    "ssim": 0.5721204779894576,
+    "seconds": 0.03884912491776049
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 2676853367,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.03
+    },
+    "psnr": 32.29933465134745,
+    "ssim": 0.8669834951003502,
+    "seconds": 0.10364391608163714
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 2676853367,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.06
+    },
+    "psnr": 28.965318931802287,
+    "ssim": 0.782171214543959,
+    "seconds": 0.12643716600723565
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 2676853367,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.12
+    },
+    "psnr": 25.91517760597627,
+    "ssim": 0.6848488859756917,
+    "seconds": 0.11913762497715652
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 2676853367,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.24
+    },
+    "psnr": 24.396119519386815,
+    "ssim": 0.6298380555112498,
+    "seconds": 0.11797091690823436
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 2676853367,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.03
+    },
+    "psnr": 32.25918931978365,
+    "ssim": 0.8775580669061315,
+    "seconds": 0.24803837505169213
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 2676853367,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.06
+    },
+    "psnr": 28.795019851666797,
+    "ssim": 0.7995757296945954,
+    "seconds": 0.27331304200924933
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 2676853367,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.12
+    },
+    "psnr": 25.645272506675116,
+    "ssim": 0.7013723199916425,
+    "seconds": 0.25212779198773205
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 2676853367,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.24
+    },
+    "psnr": 24.168634869456614,
+    "ssim": 0.6444362708916745,
+    "seconds": 0.3228628330398351
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 3045274655,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.5
+    },
+    "psnr": 30.90825432327588,
+    "ssim": 0.8108136603746402,
+    "seconds": 0.0017053750343620777
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 3045274655,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.8
+    },
+    "psnr": 29.59718940452966,
+    "ssim": 0.8370958255635988,
+    "seconds": 0.0020751669071614742
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 3045274655,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.2
+    },
+    "psnr": 27.310012128883614,
+    "ssim": 0.7647389749050153,
+    "seconds": 0.003925499971956015
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 3045274655,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.6
+    },
+    "psnr": 25.994248635006493,
+    "ssim": 0.6970022916939612,
+    "seconds": 0.0024013749789446592
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 3045274655,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.03
+    },
+    "psnr": 29.88611459672336,
+    "ssim": 0.7985164090577529,
+    "seconds": 0.03366599977016449
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 3045274655,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.06
+    },
+    "psnr": 26.81863972556372,
+    "ssim": 0.6699032750671892,
+    "seconds": 0.0337827920448035
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 3045274655,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.12
+    },
+    "psnr": 24.473166158015182,
+    "ssim": 0.5566407524992871,
+    "seconds": 0.0344799580052495
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 3045274655,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.24
+    },
+    "psnr": 23.34497077728794,
+    "ssim": 0.5048270244956867,
+    "seconds": 0.03630158305168152
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 3045274655,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.03
+    },
+    "psnr": 31.1959459933809,
+    "ssim": 0.8576485745443131,
+    "seconds": 0.13840774982236326
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 3045274655,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.06
+    },
+    "psnr": 27.682034308147504,
+    "ssim": 0.7435271156804267,
+    "seconds": 0.11623141705058515
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 3045274655,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.12
+    },
+    "psnr": 24.718618323801383,
+    "ssim": 0.6066135417085546,
+    "seconds": 0.10605512489564717
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 3045274655,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.24
+    },
+    "psnr": 23.12248338556392,
+    "ssim": 0.5252096765877955,
+    "seconds": 0.11234525009058416
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 3045274655,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.03
+    },
+    "psnr": 31.331843354216108,
+    "ssim": 0.8706733065151259,
+    "seconds": 0.2607582500204444
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 3045274655,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.06
+    },
+    "psnr": 27.632319580613405,
+    "ssim": 0.7668929056273587,
+    "seconds": 0.2522475840523839
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 3045274655,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.12
+    },
+    "psnr": 24.34049553434814,
+    "ssim": 0.6220343385983157,
+    "seconds": 0.2644294169731438
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 3045274655,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.24
+    },
+    "psnr": 22.565867782082577,
+    "ssim": 0.5254814996816103,
+    "seconds": 0.2326697080861777
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 3581694797,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.5
+    },
+    "psnr": 30.975767707913203,
+    "ssim": 0.7681935915885498,
+    "seconds": 0.001746875001117587
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 3581694797,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.8
+    },
+    "psnr": 29.92398334630769,
+    "ssim": 0.8350669092123374,
+    "seconds": 0.001833166927099228
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 3581694797,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.2
+    },
+    "psnr": 27.764486706345465,
+    "ssim": 0.7954804617418759,
+    "seconds": 0.00197049998678267
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 3581694797,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.6
+    },
+    "psnr": 26.434998223778763,
+    "ssim": 0.7496005941712788,
+    "seconds": 0.002235625172033906
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 3581694797,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.03
+    },
+    "psnr": 31.15963844772649,
+    "ssim": 0.8225450848057144,
+    "seconds": 0.02801141608506441
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 3581694797,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.06
+    },
+    "psnr": 28.458830181305167,
+    "ssim": 0.7316380261370746,
+    "seconds": 0.027275499887764454
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 3581694797,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.12
+    },
+    "psnr": 25.72126388962456,
+    "ssim": 0.6394925705511482,
+    "seconds": 0.027623542118817568
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 3581694797,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.24
+    },
+    "psnr": 23.48920289607487,
+    "ssim": 0.5785208424931175,
+    "seconds": 0.028928583953529596
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 3581694797,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.03
+    },
+    "psnr": 32.5079044167694,
+    "ssim": 0.8797182652820325,
+    "seconds": 0.09164583310484886
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 3581694797,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.06
+    },
+    "psnr": 29.56833400786795,
+    "ssim": 0.8079425767864148,
+    "seconds": 0.09020816604606807
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 3581694797,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.12
+    },
+    "psnr": 26.373977920186054,
+    "ssim": 0.7099714163871486,
+    "seconds": 0.09158875001594424
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 3581694797,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.24
+    },
+    "psnr": 23.513975169553255,
+    "ssim": 0.6252498829190953,
+    "seconds": 0.08946454199030995
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 3581694797,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.03
+    },
+    "psnr": 32.605605869688404,
+    "ssim": 0.8881089799215326,
+    "seconds": 0.1849967499729246
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 3581694797,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.06
+    },
+    "psnr": 29.51544810851312,
+    "ssim": 0.8240528693935646,
+    "seconds": 0.21130683296360075
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 3581694797,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.12
+    },
+    "psnr": 25.971432396333686,
+    "ssim": 0.7245424124081644,
+    "seconds": 0.28168545803055167
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 3581694797,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.24
+    },
+    "psnr": 22.841921586675728,
+    "ssim": 0.6276710712521479,
+    "seconds": 0.24091012496501207
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 1621206096,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.5
+    },
+    "psnr": 31.30347263343825,
+    "ssim": 0.8263477607481523,
+    "seconds": 0.004183541052043438
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 1621206096,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.8
+    },
+    "psnr": 31.3589282481958,
+    "ssim": 0.84170627802959,
+    "seconds": 0.002461541909724474
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 1621206096,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.2
+    },
+    "psnr": 29.48941237277372,
+    "ssim": 0.7591702380602762,
+    "seconds": 0.0022909161634743214
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 1621206096,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.6
+    },
+    "psnr": 28.286798629842515,
+    "ssim": 0.6833914129521483,
+    "seconds": 0.002456541173160076
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 1621206096,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.03
+    },
+    "psnr": 29.186603555113116,
+    "ssim": 0.7360721425456154,
+    "seconds": 0.03265758301131427
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 1621206096,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.06
+    },
+    "psnr": 26.39293926996821,
+    "ssim": 0.5521276302300175,
+    "seconds": 0.030445832991972566
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 1621206096,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.12
+    },
+    "psnr": 24.82101192896668,
+    "ssim": 0.4387070685879755,
+    "seconds": 0.028016458032652736
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 1621206096,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.24
+    },
+    "psnr": 24.254118418112437,
+    "ssim": 0.4008059777545962,
+    "seconds": 0.02482712478376925
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 1621206096,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.03
+    },
+    "psnr": 30.57300395884568,
+    "ssim": 0.8199862613431254,
+    "seconds": 0.09105216688476503
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 1621206096,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.06
+    },
+    "psnr": 27.439257870890977,
+    "ssim": 0.6632321772556992,
+    "seconds": 0.09320479189045727
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 1621206096,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.12
+    },
+    "psnr": 25.345715508712296,
+    "ssim": 0.518333319400868,
+    "seconds": 0.08645895891822875
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 1621206096,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.24
+    },
+    "psnr": 24.451655768319085,
+    "ssim": 0.45550822929463175,
+    "seconds": 0.09023441700264812
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 1621206096,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.03
+    },
+    "psnr": 30.709271623831246,
+    "ssim": 0.838458090936017,
+    "seconds": 0.1833880830090493
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 1621206096,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.06
+    },
+    "psnr": 27.380304457487764,
+    "ssim": 0.6966656642989668,
+    "seconds": 0.19045687513425946
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 1621206096,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.12
+    },
+    "psnr": 24.961564909996994,
+    "ssim": 0.539122648305217,
+    "seconds": 0.20225087506696582
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 1621206096,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.24
+    },
+    "psnr": 23.890862292582348,
+    "ssim": 0.46252673237965664,
+    "seconds": 0.21091591590084136
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 2675013647,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.5
+    },
+    "psnr": 30.160187910847014,
+    "ssim": 0.798858803053568,
+    "seconds": 0.0022427081130445004
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 2675013647,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.8
+    },
+    "psnr": 27.444188656528112,
+    "ssim": 0.8468187647266943,
+    "seconds": 0.0015509999357163906
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 2675013647,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.2
+    },
+    "psnr": 24.974336966652906,
+    "ssim": 0.7966325499800774,
+    "seconds": 0.0018192918505519629
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 2675013647,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.6
+    },
+    "psnr": 23.608980281410044,
+    "ssim": 0.7396145578550554,
+    "seconds": 0.0018947911448776722
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 2675013647,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.03
+    },
+    "psnr": 30.009266781689213,
+    "ssim": 0.87331124426534,
+    "seconds": 0.027012167032808065
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 2675013647,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.06
+    },
+    "psnr": 26.31985872774195,
+    "ssim": 0.7932894828215632,
+    "seconds": 0.02725087502039969
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 2675013647,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.12
+    },
+    "psnr": 22.04902292273859,
+    "ssim": 0.6290740179406477,
+    "seconds": 0.027243999997153878
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 2675013647,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.24
+    },
+    "psnr": 20.01009493674724,
+    "ssim": 0.5209835694515302,
+    "seconds": 0.02926999982446432
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 2675013647,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.03
+    },
+    "psnr": 31.432480021428894,
+    "ssim": 0.914868217206353,
+    "seconds": 0.11440545902587473
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 2675013647,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.06
+    },
+    "psnr": 27.85180126245313,
+    "ssim": 0.8662558081262892,
+    "seconds": 0.11925091687589884
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 2675013647,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.12
+    },
+    "psnr": 23.06743717896199,
+    "ssim": 0.71883336590869,
+    "seconds": 0.14308587508276105
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 2675013647,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.24
+    },
+    "psnr": 20.30688714557632,
+    "ssim": 0.5660110823565954,
+    "seconds": 0.13147487514652312
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 2675013647,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.03
+    },
+    "psnr": 31.498858228178715,
+    "ssim": 0.9192155723662688,
+    "seconds": 0.23913287511095405
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 2675013647,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.06
+    },
+    "psnr": 27.957028492629703,
+    "ssim": 0.8804953212182607,
+    "seconds": 0.214723999844864
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 2675013647,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.12
+    },
+    "psnr": 23.006636890969748,
+    "ssim": 0.7430793361477098,
+    "seconds": 0.21170812495984137
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 10,
+    "noise_seed": 2675013647,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.24
+    },
+    "psnr": 19.89721187133924,
+    "ssim": 0.5727395233199587,
+    "seconds": 0.21624529198743403
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1262906182,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.5
+    },
+    "psnr": 23.701135483832193,
+    "ssim": 0.6809968523718086,
+    "seconds": 0.001809458015486598
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1262906182,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.8
+    },
+    "psnr": 25.494698639399353,
+    "ssim": 0.7810658969689616,
+    "seconds": 0.0018621250055730343
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1262906182,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.2
+    },
+    "psnr": 24.23194232960391,
+    "ssim": 0.7465210646847046,
+    "seconds": 0.002440792042762041
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1262906182,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.6
+    },
+    "psnr": 23.045526674335374,
+    "ssim": 0.6822337100539396,
+    "seconds": 0.002634583041071892
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1262906182,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.03
+    },
+    "psnr": 23.71868397684186,
+    "ssim": 0.6801428888382336,
+    "seconds": 0.0362419169396162
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1262906182,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.06
+    },
+    "psnr": 23.239118941799816,
+    "ssim": 0.6618208412712584,
+    "seconds": 0.036473457934334874
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1262906182,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.12
+    },
+    "psnr": 20.63941115145642,
+    "ssim": 0.5017232514754492,
+    "seconds": 0.03497570799663663
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1262906182,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.24
+    },
+    "psnr": 19.286971231039296,
+    "ssim": 0.4022412643524351,
+    "seconds": 0.03398604178801179
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1262906182,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.03
+    },
+    "psnr": 24.17776899924992,
+    "ssim": 0.6957779217016995,
+    "seconds": 0.11888441606424749
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1262906182,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.06
+    },
+    "psnr": 24.150123565486183,
+    "ssim": 0.715781276212128,
+    "seconds": 0.11741733294911683
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1262906182,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.12
+    },
+    "psnr": 21.108214295940535,
+    "ssim": 0.5436473393043008,
+    "seconds": 0.1189654169138521
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1262906182,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.24
+    },
+    "psnr": 19.18679122115065,
+    "ssim": 0.38300022046651616,
+    "seconds": 0.12365108309313655
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1262906182,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.03
+    },
+    "psnr": 24.099478801546365,
+    "ssim": 0.6937957595551324,
+    "seconds": 0.24873487488366663
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1262906182,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.06
+    },
+    "psnr": 23.939958680148674,
+    "ssim": 0.7199386471006496,
+    "seconds": 0.24399075005203485
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1262906182,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.12
+    },
+    "psnr": 20.628472829213543,
+    "ssim": 0.546962023712847,
+    "seconds": 0.24268683302216232
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1262906182,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.24
+    },
+    "psnr": 18.458916363884132,
+    "ssim": 0.35486123449676626,
+    "seconds": 0.24517624988220632
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1365177971,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.5
+    },
+    "psnr": 23.918914204075826,
+    "ssim": 0.38738913519632595,
+    "seconds": 0.0019464998040348291
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1365177971,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.8
+    },
+    "psnr": 27.4483537373542,
+    "ssim": 0.6012418600777406,
+    "seconds": 0.002063040854409337
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1365177971,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.2
+    },
+    "psnr": 27.651971278510594,
+    "ssim": 0.6969667666735307,
+    "seconds": 0.0024834168143570423
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1365177971,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.6
+    },
+    "psnr": 27.053368421741908,
+    "ssim": 0.7188579651884579,
+    "seconds": 0.002620832994580269
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1365177971,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.03
+    },
+    "psnr": 24.823983994338327,
+    "ssim": 0.4178142149412678,
+    "seconds": 0.035140082938596606
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1365177971,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.06
+    },
+    "psnr": 26.371374289737098,
+    "ssim": 0.5223344297875708,
+    "seconds": 0.03433704189956188
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1365177971,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.12
+    },
+    "psnr": 24.795186264171242,
+    "ssim": 0.46859962648640346,
+    "seconds": 0.03411891683936119
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1365177971,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.24
+    },
+    "psnr": 23.592536877510675,
+    "ssim": 0.41615127116518985,
+    "seconds": 0.03407320799306035
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1365177971,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.03
+    },
+    "psnr": 25.267464649095828,
+    "ssim": 0.4383904747655169,
+    "seconds": 0.11768799996934831
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1365177971,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.06
+    },
+    "psnr": 27.621440057498198,
+    "ssim": 0.642250522428974,
+    "seconds": 0.11881320783868432
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1365177971,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.12
+    },
+    "psnr": 25.613305662558552,
+    "ssim": 0.6448158757403385,
+    "seconds": 0.12959754094481468
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1365177971,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.24
+    },
+    "psnr": 24.197218197175886,
+    "ssim": 0.5900506414124754,
+    "seconds": 0.12180983298458159
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1365177971,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.03
+    },
+    "psnr": 25.304601357806114,
+    "ssim": 0.4387250154120792,
+    "seconds": 0.25589141715317965
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1365177971,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.06
+    },
+    "psnr": 27.67022286288245,
+    "ssim": 0.6618072499519786,
+    "seconds": 0.26543237501755357
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1365177971,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.12
+    },
+    "psnr": 25.488969180665677,
+    "ssim": 0.6835109480627032,
+    "seconds": 0.27876920881681144
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1365177971,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.24
+    },
+    "psnr": 24.08596810272817,
+    "ssim": 0.6312689143917253,
+    "seconds": 0.2501514588948339
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 318867066,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.5
+    },
+    "psnr": 23.84625363267538,
+    "ssim": 0.49830480709451663,
+    "seconds": 0.0023815829772502184
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 318867066,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.8
+    },
+    "psnr": 26.745930895600804,
+    "ssim": 0.6603209285646153,
+    "seconds": 0.002365667140111327
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 318867066,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.2
+    },
+    "psnr": 26.35273429211994,
+    "ssim": 0.6829925370941115,
+    "seconds": 0.002559332875534892
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 318867066,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.6
+    },
+    "psnr": 25.562152656785656,
+    "ssim": 0.6577666962355333,
+    "seconds": 0.002699041971936822
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 318867066,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.03
+    },
+    "psnr": 24.568917267307476,
+    "ssim": 0.5182640744400536,
+    "seconds": 0.03768699988722801
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 318867066,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.06
+    },
+    "psnr": 25.35855213971796,
+    "ssim": 0.5620528900307323,
+    "seconds": 0.03748474991880357
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 318867066,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.12
+    },
+    "psnr": 23.74501567716912,
+    "ssim": 0.4695437807713175,
+    "seconds": 0.03582054190337658
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 318867066,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.24
+    },
+    "psnr": 22.747560979305344,
+    "ssim": 0.4104690962149584,
+    "seconds": 0.03493633307516575
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 318867066,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.03
+    },
+    "psnr": 25.07285823284352,
+    "ssim": 0.5461532944732218,
+    "seconds": 0.12215829198248684
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 318867066,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.06
+    },
+    "psnr": 26.50353118994459,
+    "ssim": 0.6647338017794863,
+    "seconds": 0.12095799995586276
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 318867066,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.12
+    },
+    "psnr": 24.404764264700383,
+    "ssim": 0.5864721489191878,
+    "seconds": 0.11956016696058214
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 318867066,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.24
+    },
+    "psnr": 22.95217931176733,
+    "ssim": 0.503387090465345,
+    "seconds": 0.10488704103045166
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 318867066,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.03
+    },
+    "psnr": 25.042931326657744,
+    "ssim": 0.546638176895085,
+    "seconds": 0.19279262516647577
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 318867066,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.06
+    },
+    "psnr": 26.422458867919715,
+    "ssim": 0.6822806467570016,
+    "seconds": 0.17383133410476148
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 318867066,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.12
+    },
+    "psnr": 24.08289610688156,
+    "ssim": 0.6126425171721176,
+    "seconds": 0.16337570897303522
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 318867066,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.24
+    },
+    "psnr": 22.465011405704573,
+    "ssim": 0.5190290010103569,
+    "seconds": 0.1645312919281423
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 3380126642,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.5
+    },
+    "psnr": 23.855179290285506,
+    "ssim": 0.4349795347420373,
+    "seconds": 0.0013378749135881662
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 3380126642,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.8
+    },
+    "psnr": 26.908570071797094,
+    "ssim": 0.6234443139905539,
+    "seconds": 0.0013477089814841747
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 3380126642,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.2
+    },
+    "psnr": 26.716852148469865,
+    "ssim": 0.6912518973374885,
+    "seconds": 0.0018327089492231607
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 3380126642,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.6
+    },
+    "psnr": 25.96564474352247,
+    "ssim": 0.6977210404862678,
+    "seconds": 0.0017015829216688871
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 3380126642,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.03
+    },
+    "psnr": 24.912104702751975,
+    "ssim": 0.47789480737465384,
+    "seconds": 0.02272574999369681
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 3380126642,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.06
+    },
+    "psnr": 26.324738742877848,
+    "ssim": 0.5711202333475239,
+    "seconds": 0.02293904102407396
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 3380126642,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.12
+    },
+    "psnr": 24.497584929485974,
+    "ssim": 0.5060850636018382,
+    "seconds": 0.023590999888256192
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 3380126642,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.24
+    },
+    "psnr": 22.698384816937583,
+    "ssim": 0.4426407186021987,
+    "seconds": 0.025093707954511046
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 3380126642,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.03
+    },
+    "psnr": 25.43548956715059,
+    "ssim": 0.5002057193683588,
+    "seconds": 0.09161983290687203
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 3380126642,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.06
+    },
+    "psnr": 27.820201338451362,
+    "ssim": 0.6858627895553863,
+    "seconds": 0.09060170804150403
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 3380126642,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.12
+    },
+    "psnr": 25.66998811392777,
+    "ssim": 0.667859702660086,
+    "seconds": 0.0951687500346452
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 3380126642,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.24
+    },
+    "psnr": 23.110246067820785,
+    "ssim": 0.5874387685145698,
+    "seconds": 0.10274408292025328
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 3380126642,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.03
+    },
+    "psnr": 25.448104971498505,
+    "ssim": 0.49930672692550465,
+    "seconds": 0.24121999996714294
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 3380126642,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.06
+    },
+    "psnr": 27.83204143295197,
+    "ssim": 0.7013315716163007,
+    "seconds": 0.29176187491975725
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 3380126642,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.12
+    },
+    "psnr": 25.32909329835393,
+    "ssim": 0.6976441039055915,
+    "seconds": 0.24900820897892118
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 3380126642,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.24
+    },
+    "psnr": 22.49404963937588,
+    "ssim": 0.6094529384098787,
+    "seconds": 0.2626751658972353
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 2176273003,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.5
+    },
+    "psnr": 23.92487161999773,
+    "ssim": 0.49676722900925996,
+    "seconds": 0.0019194590859115124
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 2176273003,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.8
+    },
+    "psnr": 27.58747424272247,
+    "ssim": 0.6725662661291071,
+    "seconds": 0.0022387499921023846
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 2176273003,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.2
+    },
+    "psnr": 28.02080141456579,
+    "ssim": 0.6859498887207697,
+    "seconds": 0.0025927091483026743
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 2176273003,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.6
+    },
+    "psnr": 27.588709794143263,
+    "ssim": 0.6499662288105805,
+    "seconds": 0.002738166833296418
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 2176273003,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.03
+    },
+    "psnr": 24.6607001789104,
+    "ssim": 0.49300276655342906,
+    "seconds": 0.042291666846722364
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 2176273003,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.06
+    },
+    "psnr": 25.278549724226753,
+    "ssim": 0.48757184934317493,
+    "seconds": 0.035825541941449046
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 2176273003,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.12
+    },
+    "psnr": 24.085081286930965,
+    "ssim": 0.38303551422127696,
+    "seconds": 0.0392197088804096
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 2176273003,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.24
+    },
+    "psnr": 23.523303329378354,
+    "ssim": 0.33622350941524587,
+    "seconds": 0.038533000042662024
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 2176273003,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.03
+    },
+    "psnr": 25.16774107894641,
+    "ssim": 0.5321133603532107,
+    "seconds": 0.14898679195903242
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 2176273003,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.06
+    },
+    "psnr": 26.55007488791982,
+    "ssim": 0.6077963961984624,
+    "seconds": 0.13415108411572874
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 2176273003,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.12
+    },
+    "psnr": 25.081708180797804,
+    "ssim": 0.50852806308636,
+    "seconds": 0.11804950004443526
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 2176273003,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.24
+    },
+    "psnr": 24.240276642820536,
+    "ssim": 0.4414149220296702,
+    "seconds": 0.12904216605238616
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 2176273003,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.03
+    },
+    "psnr": 25.141806444485045,
+    "ssim": 0.535687177031563,
+    "seconds": 0.27225999999791384
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 2176273003,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.06
+    },
+    "psnr": 26.475464511373055,
+    "ssim": 0.630470957133891,
+    "seconds": 0.34279404184781015
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 2176273003,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.12
+    },
+    "psnr": 24.757858512138313,
+    "ssim": 0.5345575130167312,
+    "seconds": 0.24815970892086625
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 2176273003,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.24
+    },
+    "psnr": 23.76649145726043,
+    "ssim": 0.45785869725674627,
+    "seconds": 0.22713749995455146
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1511573553,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.5
+    },
+    "psnr": 23.69192803410481,
+    "ssim": 0.5234022603547236,
+    "seconds": 0.002122208010405302
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1511573553,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.8
+    },
+    "psnr": 25.53123384424808,
+    "ssim": 0.668123749140295,
+    "seconds": 0.0019216251093894243
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1511573553,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.2
+    },
+    "psnr": 24.41790535720044,
+    "ssim": 0.7067585375384664,
+    "seconds": 0.0022102498915046453
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1511573553,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.6
+    },
+    "psnr": 23.374334965468467,
+    "ssim": 0.6947864927387716,
+    "seconds": 0.002427375176921487
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1511573553,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.03
+    },
+    "psnr": 24.369962196760866,
+    "ssim": 0.5683965365914795,
+    "seconds": 0.031351417070254683
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1511573553,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.06
+    },
+    "psnr": 24.354012084206197,
+    "ssim": 0.6294283159361003,
+    "seconds": 0.03228191705420613
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1511573553,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.12
+    },
+    "psnr": 21.288771448548665,
+    "ssim": 0.49795463990489747,
+    "seconds": 0.034633500035852194
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1511573553,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.24
+    },
+    "psnr": 19.605272305672056,
+    "ssim": 0.3983459794561401,
+    "seconds": 0.03468254208564758
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1511573553,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.03
+    },
+    "psnr": 25.000276874058063,
+    "ssim": 0.5899355304360295,
+    "seconds": 0.15566716715693474
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1511573553,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.06
+    },
+    "psnr": 25.907685456614917,
+    "ssim": 0.7427797722528521,
+    "seconds": 0.13247683295048773
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1511573553,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.12
+    },
+    "psnr": 22.38164580664617,
+    "ssim": 0.6609333848522142,
+    "seconds": 0.134313500020653
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1511573553,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.24
+    },
+    "psnr": 20.027037674962138,
+    "ssim": 0.523927036378966,
+    "seconds": 0.1431823750026524
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1511573553,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.03
+    },
+    "psnr": 25.028189130821502,
+    "ssim": 0.588093201202593,
+    "seconds": 0.2460638340562582
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1511573553,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.06
+    },
+    "psnr": 26.028655449576274,
+    "ssim": 0.7583439918106052,
+    "seconds": 0.1956919999793172
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1511573553,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.12
+    },
+    "psnr": 22.284590270439608,
+    "ssim": 0.6974629986278388,
+    "seconds": 0.1896597498562187
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 25,
+    "noise_seed": 1511573553,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.24
+    },
+    "psnr": 19.609771626477908,
+    "ssim": 0.5471023654388599,
+    "seconds": 0.1814837078563869
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 1293833607,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.5
+    },
+    "psnr": 17.955624450256963,
+    "ssim": 0.41874337932089817,
+    "seconds": 0.0012937500141561031
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 1293833607,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.8
+    },
+    "psnr": 21.93469695706664,
+    "ssim": 0.5990667722902204,
+    "seconds": 0.0013828750234097242
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 1293833607,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.2
+    },
+    "psnr": 22.719074438093834,
+    "ssim": 0.6463795163866369,
+    "seconds": 0.001692832913249731
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 1293833607,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.6
+    },
+    "psnr": 22.335671143404177,
+    "ssim": 0.6284569369529744,
+    "seconds": 0.0017253330443054438
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 1293833607,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.03
+    },
+    "psnr": 16.702337466822932,
+    "ssim": 0.3509222482745214,
+    "seconds": 0.022309958934783936
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 1293833607,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.06
+    },
+    "psnr": 19.37447066951554,
+    "ssim": 0.4377363969022998,
+    "seconds": 0.023345416178926826
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 1293833607,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.12
+    },
+    "psnr": 19.60466144326777,
+    "ssim": 0.4162718017859326,
+    "seconds": 0.022677458124235272
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 1293833607,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.24
+    },
+    "psnr": 18.550014463114433,
+    "ssim": 0.3269693620659899,
+    "seconds": 0.021766707999631763
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 1293833607,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.03
+    },
+    "psnr": 16.631466033388122,
+    "ssim": 0.35058589530828277,
+    "seconds": 0.07648516702465713
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 1293833607,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.06
+    },
+    "psnr": 19.898155376937453,
+    "ssim": 0.4606738353003264,
+    "seconds": 0.08670229208655655
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 1293833607,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.12
+    },
+    "psnr": 20.487900455022043,
+    "ssim": 0.48485158927815936,
+    "seconds": 0.08598245796747506
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 1293833607,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.24
+    },
+    "psnr": 19.019129645536303,
+    "ssim": 0.3667848879827385,
+    "seconds": 0.09663758403621614
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 1293833607,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.03
+    },
+    "psnr": 16.563537782733185,
+    "ssim": 0.34908176951227715,
+    "seconds": 0.22188187506981194
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 1293833607,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.06
+    },
+    "psnr": 19.75412935830529,
+    "ssim": 0.4562546491618851,
+    "seconds": 0.24517483403906226
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 1293833607,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.12
+    },
+    "psnr": 20.08367179802288,
+    "ssim": 0.48264958949152686,
+    "seconds": 0.3079955419525504
+  },
+  {
+    "image_id": "159029",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 1293833607,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.24
+    },
+    "psnr": 18.38415809992044,
+    "ssim": 0.34996988909414045,
+    "seconds": 0.24612854211591184
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 2088878724,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.5
+    },
+    "psnr": 17.98358488605089,
+    "ssim": 0.1762072273667851,
+    "seconds": 0.0022037080489099026
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 2088878724,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.8
+    },
+    "psnr": 22.67164211053588,
+    "ssim": 0.3403818966335493,
+    "seconds": 0.002190542174503207
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 2088878724,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.2
+    },
+    "psnr": 24.81994169656825,
+    "ssim": 0.48785117216227053,
+    "seconds": 0.0022301250137388706
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 2088878724,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.6
+    },
+    "psnr": 25.447469473009846,
+    "ssim": 0.5805691296190628,
+    "seconds": 0.0028171248268336058
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 2088878724,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.03
+    },
+    "psnr": 17.034817389652602,
+    "ssim": 0.14272843196253662,
+    "seconds": 0.034147958969697356
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 2088878724,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.06
+    },
+    "psnr": 20.51953378642238,
+    "ssim": 0.214869186744986,
+    "seconds": 0.033642583061009645
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 2088878724,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.12
+    },
+    "psnr": 22.24492959944395,
+    "ssim": 0.26632300144871707,
+    "seconds": 0.03150070901028812
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 2088878724,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.24
+    },
+    "psnr": 21.701902485968883,
+    "ssim": 0.23512401559356613,
+    "seconds": 0.03054733294993639
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 2088878724,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.03
+    },
+    "psnr": 16.997399893466692,
+    "ssim": 0.14326571357657025,
+    "seconds": 0.10704933409579098
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 2088878724,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.06
+    },
+    "psnr": 21.33719211819873,
+    "ssim": 0.24185191373174678,
+    "seconds": 0.11795158288441598
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 2088878724,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.12
+    },
+    "psnr": 24.14634884689805,
+    "ssim": 0.43479384072402166,
+    "seconds": 0.09985424997285008
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 2088878724,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.24
+    },
+    "psnr": 23.59540977049006,
+    "ssim": 0.48581066772277465,
+    "seconds": 0.09815304214134812
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 2088878724,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.03
+    },
+    "psnr": 16.975629190818605,
+    "ssim": 0.14289389268417763,
+    "seconds": 0.18862166698090732
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 2088878724,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.06
+    },
+    "psnr": 21.440878181346097,
+    "ssim": 0.24500577729275053,
+    "seconds": 0.17882049991749227
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 2088878724,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.12
+    },
+    "psnr": 24.348009470054464,
+    "ssim": 0.4768168046948416,
+    "seconds": 0.19418679201044142
+  },
+  {
+    "image_id": "20008",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 2088878724,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.24
+    },
+    "psnr": 23.799242201890422,
+    "ssim": 0.575693940014231,
+    "seconds": 0.21938124997541308
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 1453467968,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.5
+    },
+    "psnr": 17.9726155990244,
+    "ssim": 0.25314578862158316,
+    "seconds": 0.0021094169933348894
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 1453467968,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.8
+    },
+    "psnr": 22.43134434309832,
+    "ssim": 0.4249014673153931,
+    "seconds": 0.0023997919633984566
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 1453467968,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.2
+    },
+    "psnr": 24.083453781661433,
+    "ssim": 0.5228780997406691,
+    "seconds": 0.002088624984025955
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 1453467968,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.6
+    },
+    "psnr": 24.358743721950265,
+    "ssim": 0.561951191002736,
+    "seconds": 0.002179333008825779
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 1453467968,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.03
+    },
+    "psnr": 16.731784509602083,
+    "ssim": 0.20317264688984651,
+    "seconds": 0.04177387501113117
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 1453467968,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.06
+    },
+    "psnr": 19.961468916173498,
+    "ssim": 0.2831782192119828,
+    "seconds": 0.03885429189540446
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 1453467968,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.12
+    },
+    "psnr": 21.739872481289773,
+    "ssim": 0.32721551675048005,
+    "seconds": 0.03359250002540648
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 1453467968,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.24
+    },
+    "psnr": 21.20998069844194,
+    "ssim": 0.2819315577668648,
+    "seconds": 0.033705457812175155
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 1453467968,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.03
+    },
+    "psnr": 16.668765318975048,
+    "ssim": 0.2037929377116694,
+    "seconds": 0.11817612498998642
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 1453467968,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.06
+    },
+    "psnr": 20.600762932978537,
+    "ssim": 0.30809484226119344,
+    "seconds": 0.11584787489846349
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 1453467968,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.12
+    },
+    "psnr": 23.2709117604157,
+    "ssim": 0.4505323885949965,
+    "seconds": 0.11302658286876976
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 1453467968,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.24
+    },
+    "psnr": 22.54317409160882,
+    "ssim": 0.4458763741065459,
+    "seconds": 0.11078683380037546
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 1453467968,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.03
+    },
+    "psnr": 16.61810205395608,
+    "ssim": 0.20244571632514127,
+    "seconds": 0.21272050007246435
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 1453467968,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.06
+    },
+    "psnr": 20.593229761450083,
+    "ssim": 0.30771640947311363,
+    "seconds": 0.23216112493537366
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 1453467968,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.12
+    },
+    "psnr": 23.19078678950739,
+    "ssim": 0.4735166226693142,
+    "seconds": 0.22937520896084607
+  },
+  {
+    "image_id": "155060",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 1453467968,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.24
+    },
+    "psnr": 22.306275883222213,
+    "ssim": 0.4933635026314715,
+    "seconds": 0.22616554191336036
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 463365755,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.5
+    },
+    "psnr": 17.95572961721716,
+    "ssim": 0.2148456390757485,
+    "seconds": 0.00228695897385478
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 463365755,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.8
+    },
+    "psnr": 22.449952963391663,
+    "ssim": 0.3750906645585521,
+    "seconds": 0.0019281250424683094
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 463365755,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.2
+    },
+    "psnr": 24.25033362150977,
+    "ssim": 0.4999364109199567,
+    "seconds": 0.002189040882512927
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 463365755,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.6
+    },
+    "psnr": 24.6232475738081,
+    "ssim": 0.5736514063173183,
+    "seconds": 0.00245974981226027
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 463365755,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.03
+    },
+    "psnr": 16.984206292613628,
+    "ssim": 0.1811873207626898,
+    "seconds": 0.03921349998563528
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 463365755,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.06
+    },
+    "psnr": 20.36364407684146,
+    "ssim": 0.2616643997042512,
+    "seconds": 0.03462349995970726
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 463365755,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.12
+    },
+    "psnr": 21.95011786226109,
+    "ssim": 0.31487831647270653,
+    "seconds": 0.03505766694433987
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 463365755,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.24
+    },
+    "psnr": 21.022893916373718,
+    "ssim": 0.2737503580221711,
+    "seconds": 0.035678999964147806
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 463365755,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.03
+    },
+    "psnr": 16.90444475550862,
+    "ssim": 0.1807497273471501,
+    "seconds": 0.11957149999216199
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 463365755,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.06
+    },
+    "psnr": 21.144950573105685,
+    "ssim": 0.28937212784007454,
+    "seconds": 0.1200992080848664
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 463365755,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.12
+    },
+    "psnr": 23.825903368947134,
+    "ssim": 0.4731749129364245,
+    "seconds": 0.1193638751283288
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 463365755,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.24
+    },
+    "psnr": 22.44052685006121,
+    "ssim": 0.4928988446062503,
+    "seconds": 0.11798783298581839
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 463365755,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.03
+    },
+    "psnr": 16.86794582093286,
+    "ssim": 0.17962154375433573,
+    "seconds": 0.24234491703100502
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 463365755,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.06
+    },
+    "psnr": 21.1768169434305,
+    "ssim": 0.28894207888567874,
+    "seconds": 0.21205316693522036
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 463365755,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.12
+    },
+    "psnr": 23.746751188047917,
+    "ssim": 0.5024647008366313,
+    "seconds": 0.2034858341794461
+  },
+  {
+    "image_id": "286092",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 463365755,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.24
+    },
+    "psnr": 22.055520179790786,
+    "ssim": 0.558042199558525,
+    "seconds": 0.20395529200322926
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 777574646,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.5
+    },
+    "psnr": 17.973456995947885,
+    "ssim": 0.22336372392880552,
+    "seconds": 0.0012029579374939203
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 777574646,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.8
+    },
+    "psnr": 22.690286972535382,
+    "ssim": 0.4169606601553288,
+    "seconds": 0.0012671670410782099
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 777574646,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.2
+    },
+    "psnr": 24.974667797666086,
+    "ssim": 0.5257730556358089,
+    "seconds": 0.0014640840236097574
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 777574646,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.6
+    },
+    "psnr": 25.78895549245566,
+    "ssim": 0.5600248364116297,
+    "seconds": 0.0015702089294791222
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 777574646,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.03
+    },
+    "psnr": 16.962935614899056,
+    "ssim": 0.17229276922510292,
+    "seconds": 0.01907370798289776
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 777574646,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.06
+    },
+    "psnr": 20.317944934134577,
+    "ssim": 0.25031255348309367,
+    "seconds": 0.02275975001975894
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 777574646,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.12
+    },
+    "psnr": 22.084968046818965,
+    "ssim": 0.27841172930385744,
+    "seconds": 0.021032750140875578
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 777574646,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.24
+    },
+    "psnr": 21.760452557117613,
+    "ssim": 0.23661806527028598,
+    "seconds": 0.020453458186239004
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 777574646,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.03
+    },
+    "psnr": 16.88029859635276,
+    "ssim": 0.174479166705644,
+    "seconds": 0.06836008396930993
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 777574646,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.06
+    },
+    "psnr": 21.063940143090996,
+    "ssim": 0.2869920423683186,
+    "seconds": 0.06787620787508786
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 777574646,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.12
+    },
+    "psnr": 24.02900501784046,
+    "ssim": 0.42172774953316977,
+    "seconds": 0.08304645796306431
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 777574646,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.24
+    },
+    "psnr": 23.771248010461864,
+    "ssim": 0.40608183579046625,
+    "seconds": 0.09102091612294316
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 777574646,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.03
+    },
+    "psnr": 16.83527485876659,
+    "ssim": 0.17385002633947344,
+    "seconds": 0.15809916704893112
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 777574646,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.06
+    },
+    "psnr": 21.07284427018703,
+    "ssim": 0.2888664460408958,
+    "seconds": 0.2020439589396119
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 777574646,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.12
+    },
+    "psnr": 24.005965170929496,
+    "ssim": 0.4470815429619584,
+    "seconds": 0.26999154197983444
+  },
+  {
+    "image_id": "100075",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 777574646,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.24
+    },
+    "psnr": 23.625808263420716,
+    "ssim": 0.4469694357447787,
+    "seconds": 0.2867399170063436
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 3865455197,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.5
+    },
+    "psnr": 17.904441078586295,
+    "ssim": 0.3124929780587564,
+    "seconds": 0.0022513330914080143
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 3865455197,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.8
+    },
+    "psnr": 21.863361108790436,
+    "ssim": 0.4549840995853815,
+    "seconds": 0.0021780829411000013
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 3865455197,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.2
+    },
+    "psnr": 22.761614340865542,
+    "ssim": 0.5420379604071889,
+    "seconds": 0.002528750104829669
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 3865455197,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.6
+    },
+    "psnr": 22.54628203154938,
+    "ssim": 0.5863465698208997,
+    "seconds": 0.003052624873816967
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 3865455197,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.03
+    },
+    "psnr": 16.653070198669717,
+    "ssim": 0.26594095381000193,
+    "seconds": 0.0347759579308331
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 3865455197,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.06
+    },
+    "psnr": 19.484585987410085,
+    "ssim": 0.3333278234108115,
+    "seconds": 0.0342461250256747
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 3865455197,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.12
+    },
+    "psnr": 20.021784479846936,
+    "ssim": 0.3358068360220609,
+    "seconds": 0.03401829092763364
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 3865455197,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.24
+    },
+    "psnr": 18.843944559697768,
+    "ssim": 0.2606484646033214,
+    "seconds": 0.03459820803254843
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 3865455197,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.03
+    },
+    "psnr": 16.599550654020835,
+    "ssim": 0.2667227536908161,
+    "seconds": 0.11878166696988046
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 3865455197,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.06
+    },
+    "psnr": 20.157629628603154,
+    "ssim": 0.3620381471534025,
+    "seconds": 0.12116433284245431
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 3865455197,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.12
+    },
+    "psnr": 21.377600552079702,
+    "ssim": 0.4760205651132576,
+    "seconds": 0.12156358291395009
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 3865455197,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.24
+    },
+    "psnr": 19.78259130947148,
+    "ssim": 0.44446667913944643,
+    "seconds": 0.120009999955073
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 3865455197,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.03
+    },
+    "psnr": 16.5659650200368,
+    "ssim": 0.2667655805395083,
+    "seconds": 0.2484952500090003
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 3865455197,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.06
+    },
+    "psnr": 20.156850198313855,
+    "ssim": 0.3634929380948664,
+    "seconds": 0.23585108295083046
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 3865455197,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.12
+    },
+    "psnr": 21.285105320253265,
+    "ssim": 0.5028916901966373,
+    "seconds": 0.2428147499449551
+  },
+  {
+    "image_id": "61060",
+    "noise": "gaussian",
+    "level": 50,
+    "noise_seed": 3865455197,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.24
+    },
+    "psnr": 19.441647674129086,
+    "ssim": 0.5013119600533869,
+    "seconds": 0.22967141587287188
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4220427500,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.5
+    },
+    "psnr": 17.437180773063243,
+    "ssim": 0.43753434397812185,
+    "seconds": 0.0017791660502552986
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4220427500,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.8
+    },
+    "psnr": 21.514723120042145,
+    "ssim": 0.6102806337107559,
+    "seconds": 0.002172917127609253
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4220427500,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.2
+    },
+    "psnr": 22.47318920775953,
+    "ssim": 0.6473111788157371,
+    "seconds": 0.00229816697537899
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4220427500,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.6
+    },
+    "psnr": 22.200636359861036,
+    "ssim": 0.6253708274908175,
+    "seconds": 0.0023888330906629562
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4220427500,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.03
+    },
+    "psnr": 14.63748142372408,
+    "ssim": 0.3327174658674557,
+    "seconds": 0.033323208102956414
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4220427500,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.06
+    },
+    "psnr": 16.79441366014564,
+    "ssim": 0.4020169637815194,
+    "seconds": 0.03281366708688438
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4220427500,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.12
+    },
+    "psnr": 19.058792454919757,
+    "ssim": 0.4333341256581558,
+    "seconds": 0.032532584154978395
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4220427500,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.24
+    },
+    "psnr": 18.865458851021412,
+    "ssim": 0.3643013954309478,
+    "seconds": 0.03167845797725022
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4220427500,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.03
+    },
+    "psnr": 14.653795974202017,
+    "ssim": 0.33530459240043226,
+    "seconds": 0.10744433314539492
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4220427500,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.06
+    },
+    "psnr": 16.773617958554325,
+    "ssim": 0.4092558275964697,
+    "seconds": 0.10899354098364711
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4220427500,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.12
+    },
+    "psnr": 19.642385105361292,
+    "ssim": 0.46681427186599417,
+    "seconds": 0.11122100008651614
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4220427500,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.24
+    },
+    "psnr": 19.489868032731273,
+    "ssim": 0.4032267703990933,
+    "seconds": 0.10873970808461308
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4220427500,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.03
+    },
+    "psnr": 14.653269470346604,
+    "ssim": 0.3361008018896214,
+    "seconds": 0.23842270788736641
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4220427500,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.06
+    },
+    "psnr": 16.698401240443086,
+    "ssim": 0.40778830529173965,
+    "seconds": 0.22739137499593198
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4220427500,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.12
+    },
+    "psnr": 19.420321837577305,
+    "ssim": 0.4644414621770454,
+    "seconds": 0.22991162491962314
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4220427500,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.24
+    },
+    "psnr": 18.965264804430337,
+    "ssim": 0.39250328208881546,
+    "seconds": 0.2288264581002295
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4186556464,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.5
+    },
+    "psnr": 17.92400327691112,
+    "ssim": 0.17706499235087905,
+    "seconds": 0.0019227080047130585
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4186556464,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.8
+    },
+    "psnr": 22.618561523542237,
+    "ssim": 0.3479688353238403,
+    "seconds": 0.001959374872967601
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4186556464,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.2
+    },
+    "psnr": 24.75625468553055,
+    "ssim": 0.49618580799418704,
+    "seconds": 0.00237091607414186
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4186556464,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.6
+    },
+    "psnr": 25.394350905951324,
+    "ssim": 0.5871835720083349,
+    "seconds": 0.0027184579521417618
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4186556464,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.03
+    },
+    "psnr": 15.549345832624674,
+    "ssim": 0.12166474448369342,
+    "seconds": 0.033370374934747815
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4186556464,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.06
+    },
+    "psnr": 18.287985609804885,
+    "ssim": 0.17409742257455266,
+    "seconds": 0.032259375089779496
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4186556464,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.12
+    },
+    "psnr": 21.665305658096393,
+    "ssim": 0.26554305378912374,
+    "seconds": 0.033325749915093184
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4186556464,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.24
+    },
+    "psnr": 21.990696488583865,
+    "ssim": 0.2621027257312623,
+    "seconds": 0.03729224996641278
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4186556464,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.03
+    },
+    "psnr": 15.517507182936328,
+    "ssim": 0.1219588178954623,
+    "seconds": 0.11679845792241395
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4186556464,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.06
+    },
+    "psnr": 18.48285346138074,
+    "ssim": 0.18243487285781237,
+    "seconds": 0.12192908301949501
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4186556464,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.12
+    },
+    "psnr": 23.049649824477584,
+    "ssim": 0.3600695297370122,
+    "seconds": 0.12203766708262265
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4186556464,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.24
+    },
+    "psnr": 23.886898928490716,
+    "ssim": 0.4918779249002023,
+    "seconds": 0.11721058399416506
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4186556464,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.03
+    },
+    "psnr": 15.511547046032984,
+    "ssim": 0.12178975522354381,
+    "seconds": 0.25334883318282664
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4186556464,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.06
+    },
+    "psnr": 18.49535353581674,
+    "ssim": 0.18262857595315052,
+    "seconds": 0.2676579998806119
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4186556464,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.12
+    },
+    "psnr": 23.211289236774405,
+    "ssim": 0.3762779995625735,
+    "seconds": 0.26630612509325147
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4186556464,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.24
+    },
+    "psnr": 24.10584412737924,
+    "ssim": 0.5638543221179165,
+    "seconds": 0.25842587486840785
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4148059379,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.5
+    },
+    "psnr": 16.178801014406105,
+    "ssim": 0.2322275904924497,
+    "seconds": 0.0019439589232206345
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4148059379,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.8
+    },
+    "psnr": 20.866193527500872,
+    "ssim": 0.37875682890954754,
+    "seconds": 0.0021299580112099648
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4148059379,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.2
+    },
+    "psnr": 23.005830542537122,
+    "ssim": 0.4616670119499961,
+    "seconds": 0.002477708039805293
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4148059379,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.6
+    },
+    "psnr": 23.669778019157217,
+    "ssim": 0.5041830232657373,
+    "seconds": 0.0026834579184651375
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4148059379,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.03
+    },
+    "psnr": 13.215665629996122,
+    "ssim": 0.16398473291863494,
+    "seconds": 0.03349212510511279
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4148059379,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.06
+    },
+    "psnr": 15.46603518016811,
+    "ssim": 0.21033313903474085,
+    "seconds": 0.03227325016632676
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4148059379,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.12
+    },
+    "psnr": 18.802633351609586,
+    "ssim": 0.2580152451179623,
+    "seconds": 0.03739087493158877
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4148059379,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.24
+    },
+    "psnr": 20.41282768745382,
+    "ssim": 0.24760892377737356,
+    "seconds": 0.03584354207850993
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4148059379,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.03
+    },
+    "psnr": 13.257713839418292,
+    "ssim": 0.16570152640078498,
+    "seconds": 0.11841012490913272
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4148059379,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.06
+    },
+    "psnr": 15.445105570407048,
+    "ssim": 0.21742988583891498,
+    "seconds": 0.11875241692177951
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4148059379,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.12
+    },
+    "psnr": 19.63746517377986,
+    "ssim": 0.3005626181190953,
+    "seconds": 0.10882266703993082
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4148059379,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.24
+    },
+    "psnr": 22.182652796597996,
+    "ssim": 0.35612990688282475,
+    "seconds": 0.10766487498767674
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4148059379,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.03
+    },
+    "psnr": 13.265028251150975,
+    "ssim": 0.16562309032319966,
+    "seconds": 0.2151732922066003
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4148059379,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.06
+    },
+    "psnr": 15.40845764541988,
+    "ssim": 0.21727012676589896,
+    "seconds": 0.21233604103326797
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4148059379,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.12
+    },
+    "psnr": 19.66388168979445,
+    "ssim": 0.3067510962242706,
+    "seconds": 0.2192764999344945
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 4148059379,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.24
+    },
+    "psnr": 22.163273590408355,
+    "ssim": 0.3820991507809071,
+    "seconds": 0.2573808338493109
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 3815510292,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.5
+    },
+    "psnr": 16.341763588404888,
+    "ssim": 0.20495204359795963,
+    "seconds": 0.0020838750060647726
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 3815510292,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.8
+    },
+    "psnr": 21.0444930857544,
+    "ssim": 0.34777813699697346,
+    "seconds": 0.0020708341617137194
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 3815510292,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.2
+    },
+    "psnr": 23.265940757289485,
+    "ssim": 0.454685619010783,
+    "seconds": 0.002441916847601533
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 3815510292,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.6
+    },
+    "psnr": 23.980775527715107,
+    "ssim": 0.526327175350754,
+    "seconds": 0.002692500129342079
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 3815510292,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.03
+    },
+    "psnr": 13.432513758133398,
+    "ssim": 0.149842491203676,
+    "seconds": 0.034623875049874187
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 3815510292,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.06
+    },
+    "psnr": 15.723422337146019,
+    "ssim": 0.20336707129608125,
+    "seconds": 0.035695584025233984
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 3815510292,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.12
+    },
+    "psnr": 19.16019511648683,
+    "ssim": 0.26415339240530766,
+    "seconds": 0.03813904197886586
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 3815510292,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.24
+    },
+    "psnr": 20.559761350413233,
+    "ssim": 0.2584821513182101,
+    "seconds": 0.04020466702058911
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 3815510292,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.03
+    },
+    "psnr": 13.478576767242277,
+    "ssim": 0.14958732643383857,
+    "seconds": 0.12312287511304021
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 3815510292,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.06
+    },
+    "psnr": 15.730402803312383,
+    "ssim": 0.21002427405919508,
+    "seconds": 0.12084412504918873
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 3815510292,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.12
+    },
+    "psnr": 20.041910818429706,
+    "ssim": 0.3207540154028243,
+    "seconds": 0.11810545902699232
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 3815510292,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.24
+    },
+    "psnr": 22.36207777320152,
+    "ssim": 0.3987697312225505,
+    "seconds": 0.11752462503500283
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 3815510292,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.03
+    },
+    "psnr": 13.488741019959004,
+    "ssim": 0.15005161049296226,
+    "seconds": 0.24253637483343482
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 3815510292,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.06
+    },
+    "psnr": 15.700968668362961,
+    "ssim": 0.2091296237521456,
+    "seconds": 0.24347483296878636
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 3815510292,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.12
+    },
+    "psnr": 20.074220139974408,
+    "ssim": 0.3249960912299276,
+    "seconds": 0.233421792043373
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 3815510292,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.24
+    },
+    "psnr": 22.215274814599525,
+    "ssim": 0.427954093646397,
+    "seconds": 0.23210862511768937
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 1188054065,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.5
+    },
+    "psnr": 18.480873804120716,
+    "ssim": 0.2611659227553673,
+    "seconds": 0.001968917204067111
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 1188054065,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.8
+    },
+    "psnr": 23.161868601030736,
+    "ssim": 0.4633474113471488,
+    "seconds": 0.0022727090399712324
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 1188054065,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.2
+    },
+    "psnr": 25.30852278404367,
+    "ssim": 0.5597435159075007,
+    "seconds": 0.0023136669769883156
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 1188054065,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.6
+    },
+    "psnr": 25.98990279099175,
+    "ssim": 0.5807259702319844,
+    "seconds": 0.0027077090926468372
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 1188054065,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.03
+    },
+    "psnr": 16.15065445742359,
+    "ssim": 0.18506942688984737,
+    "seconds": 0.03577141696587205
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 1188054065,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.06
+    },
+    "psnr": 18.853565006968335,
+    "ssim": 0.2579434495293464,
+    "seconds": 0.03598725004121661
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 1188054065,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.12
+    },
+    "psnr": 21.845137543631186,
+    "ssim": 0.31538113868055306,
+    "seconds": 0.0328123748768121
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 1188054065,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.24
+    },
+    "psnr": 22.198942573582023,
+    "ssim": 0.2780073777574791,
+    "seconds": 0.03317704191431403
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 1188054065,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.03
+    },
+    "psnr": 16.11536544774218,
+    "ssim": 0.18671124285694887,
+    "seconds": 0.1171538329217583
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 1188054065,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.06
+    },
+    "psnr": 19.019614931454814,
+    "ssim": 0.27971010167172766,
+    "seconds": 0.11306716687977314
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 1188054065,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.12
+    },
+    "psnr": 23.136745296820425,
+    "ssim": 0.41768419725147393,
+    "seconds": 0.11919450014829636
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 1188054065,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.24
+    },
+    "psnr": 24.023145992744407,
+    "ssim": 0.4328037734829607,
+    "seconds": 0.11061950004659593
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 1188054065,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.03
+    },
+    "psnr": 16.0940046312785,
+    "ssim": 0.1868118619871185,
+    "seconds": 0.22403858392499387
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 1188054065,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.06
+    },
+    "psnr": 18.976417543669356,
+    "ssim": 0.28013580759812945,
+    "seconds": 0.23282429086975753
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 1188054065,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.12
+    },
+    "psnr": 23.12712469481518,
+    "ssim": 0.43498899261047597,
+    "seconds": 0.23087708395905793
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 1188054065,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.24
+    },
+    "psnr": 23.908413348098264,
+    "ssim": 0.4716586571037691,
+    "seconds": 0.243356249993667
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 814396210,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.5
+    },
+    "psnr": 15.39480380715774,
+    "ssim": 0.2523551087951336,
+    "seconds": 0.0017064581625163555
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 814396210,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.8
+    },
+    "psnr": 19.844138545169624,
+    "ssim": 0.3854532811226398,
+    "seconds": 0.0018777921795845032
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 814396210,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.2
+    },
+    "psnr": 21.54546189811655,
+    "ssim": 0.46986503641840943,
+    "seconds": 0.002553332829847932
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 814396210,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.6
+    },
+    "psnr": 21.84198729714064,
+    "ssim": 0.5230627038521217,
+    "seconds": 0.002478707814589143
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 814396210,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.03
+    },
+    "psnr": 12.311811970482037,
+    "ssim": 0.1816641055631536,
+    "seconds": 0.032770416932180524
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 814396210,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.06
+    },
+    "psnr": 14.399849251085897,
+    "ssim": 0.22087236973973803,
+    "seconds": 0.036582959117367864
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 814396210,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.12
+    },
+    "psnr": 17.49653235828838,
+    "ssim": 0.2650285577296953,
+    "seconds": 0.04146379209123552
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 814396210,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.24
+    },
+    "psnr": 18.42012484987971,
+    "ssim": 0.2439628922936787,
+    "seconds": 0.031389999901875854
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 814396210,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.03
+    },
+    "psnr": 12.364757775838974,
+    "ssim": 0.18320488420517458,
+    "seconds": 0.11013158410787582
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 814396210,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.06
+    },
+    "psnr": 14.344900085255134,
+    "ssim": 0.2250906353440647,
+    "seconds": 0.11665608314797282
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 814396210,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.12
+    },
+    "psnr": 18.243402848889293,
+    "ssim": 0.3013687471786756,
+    "seconds": 0.12781754089519382
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 814396210,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.24
+    },
+    "psnr": 19.921412642852005,
+    "ssim": 0.37195047717802243,
+    "seconds": 0.11835549981333315
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 814396210,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.03
+    },
+    "psnr": 12.38363644879859,
+    "ssim": 0.18349428905889195,
+    "seconds": 0.2450015409849584
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 814396210,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.06
+    },
+    "psnr": 14.315946979855712,
+    "ssim": 0.22372652678988747,
+    "seconds": 0.2343996251001954
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 814396210,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.12
+    },
+    "psnr": 18.252986426856058,
+    "ssim": 0.30250908592010545,
+    "seconds": 0.24716808320954442
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 10,
+    "noise_seed": 814396210,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.24
+    },
+    "psnr": 19.813889355608183,
+    "ssim": 0.39976153649832846,
+    "seconds": 0.24615520797669888
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 3313477570,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.5
+    },
+    "psnr": 21.337784433595903,
+    "ssim": 0.6143404707631103,
+    "seconds": 0.0023155000526458025
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 3313477570,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.8
+    },
+    "psnr": 24.21808459282413,
+    "ssim": 0.7344855103282102,
+    "seconds": 0.002202667063102126
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 3313477570,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.2
+    },
+    "psnr": 23.760425146081356,
+    "ssim": 0.7199765113664407,
+    "seconds": 0.0028873749542981386
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 3313477570,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.6
+    },
+    "psnr": 22.839584338655232,
+    "ssim": 0.6675489203693274,
+    "seconds": 0.002800416899845004
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 3313477570,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.03
+    },
+    "psnr": 19.726777866616423,
+    "ssim": 0.5538343682016355,
+    "seconds": 0.03726925002411008
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 3313477570,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.06
+    },
+    "psnr": 21.592324702033064,
+    "ssim": 0.5980045153956741,
+    "seconds": 0.03689816687256098
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 3313477570,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.12
+    },
+    "psnr": 21.001387619311878,
+    "ssim": 0.521582407192852,
+    "seconds": 0.0350188750308007
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 3313477570,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.24
+    },
+    "psnr": 19.387583878515475,
+    "ssim": 0.4017676645052611,
+    "seconds": 0.036446250043809414
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 3313477570,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.03
+    },
+    "psnr": 19.716874941282978,
+    "ssim": 0.5599552153392628,
+    "seconds": 0.12166716600768268
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 3313477570,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.06
+    },
+    "psnr": 22.035633375603666,
+    "ssim": 0.626197267381608,
+    "seconds": 0.12258916697464883
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 3313477570,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.12
+    },
+    "psnr": 21.693090294291654,
+    "ssim": 0.5728651573454865,
+    "seconds": 0.16882008290849626
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 3313477570,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.24
+    },
+    "psnr": 19.59023130375447,
+    "ssim": 0.4169868141974448,
+    "seconds": 0.12552512506954372
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 3313477570,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.03
+    },
+    "psnr": 19.67693065358042,
+    "ssim": 0.5599268351672889,
+    "seconds": 0.23902316694147885
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 3313477570,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.06
+    },
+    "psnr": 21.901283006447954,
+    "ssim": 0.6262309385755599,
+    "seconds": 0.25467254198156297
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 3313477570,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.12
+    },
+    "psnr": 21.330795760564406,
+    "ssim": 0.5744557937753975,
+    "seconds": 0.26297875004820526
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 3313477570,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.24
+    },
+    "psnr": 18.965725089168075,
+    "ssim": 0.40241022006783567,
+    "seconds": 0.25527524994686246
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2386027914,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.5
+    },
+    "psnr": 21.86921831270084,
+    "ssim": 0.308843796966533,
+    "seconds": 0.001962499925866723
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2386027914,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.8
+    },
+    "psnr": 25.93231783851468,
+    "ssim": 0.5218382569753205,
+    "seconds": 0.002090957947075367
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2386027914,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.2
+    },
+    "psnr": 26.87903214533778,
+    "ssim": 0.6434975665246446,
+    "seconds": 0.002483250107616186
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2386027914,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.6
+    },
+    "psnr": 26.662990475688776,
+    "ssim": 0.687786774014378,
+    "seconds": 0.0026571250054985285
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2386027914,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.03
+    },
+    "psnr": 21.127680916723563,
+    "ssim": 0.2782048770722081,
+    "seconds": 0.03383391606621444
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2386027914,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.06
+    },
+    "psnr": 24.17147117171104,
+    "ssim": 0.40333601751830234,
+    "seconds": 0.03475895803421736
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2386027914,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.12
+    },
+    "psnr": 24.548279116476877,
+    "ssim": 0.432694443604477,
+    "seconds": 0.03818483301438391
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2386027914,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.24
+    },
+    "psnr": 23.357120765980408,
+    "ssim": 0.3759372154036585,
+    "seconds": 0.03091037506237626
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2386027914,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.03
+    },
+    "psnr": 21.163906326666865,
+    "ssim": 0.2809224716241797,
+    "seconds": 0.10450366698205471
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2386027914,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.06
+    },
+    "psnr": 25.04657921500284,
+    "ssim": 0.4646340628809235,
+    "seconds": 0.1066428329795599
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2386027914,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.12
+    },
+    "psnr": 25.758189086987016,
+    "ssim": 0.6110864214010646,
+    "seconds": 0.10549979098141193
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2386027914,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.24
+    },
+    "psnr": 24.301276211117898,
+    "ssim": 0.5806375510035781,
+    "seconds": 0.10628579114563763
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2386027914,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.03
+    },
+    "psnr": 21.149499453195574,
+    "ssim": 0.2799443214124912,
+    "seconds": 0.20426149992272258
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2386027914,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.06
+    },
+    "psnr": 25.10858332039454,
+    "ssim": 0.4717088021646462,
+    "seconds": 0.1960391248576343
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2386027914,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.12
+    },
+    "psnr": 25.749519300315665,
+    "ssim": 0.6498310234444765,
+    "seconds": 0.19720920780673623
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2386027914,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.24
+    },
+    "psnr": 24.25946984629626,
+    "ssim": 0.6343390584821568,
+    "seconds": 0.1923744580708444
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2649552864,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.5
+    },
+    "psnr": 20.08157670475233,
+    "ssim": 0.3682912045017274,
+    "seconds": 0.0017014590557664633
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2649552864,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.8
+    },
+    "psnr": 24.08452798235225,
+    "ssim": 0.516113318683367,
+    "seconds": 0.0017926248256117105
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2649552864,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.2
+    },
+    "psnr": 25.04701946387856,
+    "ssim": 0.5734827669169271,
+    "seconds": 0.002797457855194807
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2649552864,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.6
+    },
+    "psnr": 24.888134547215905,
+    "ssim": 0.5874160197965411,
+    "seconds": 0.0021238750778138638
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2649552864,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.03
+    },
+    "psnr": 18.442250462892744,
+    "ssim": 0.31696922938403566,
+    "seconds": 0.028770667035132647
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2649552864,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.06
+    },
+    "psnr": 21.205998466669644,
+    "ssim": 0.3761401515812668,
+    "seconds": 0.03078129212372005
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2649552864,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.12
+    },
+    "psnr": 22.7460373440343,
+    "ssim": 0.37673336550692654,
+    "seconds": 0.0281892919447273
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2649552864,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.24
+    },
+    "psnr": 22.078664555690068,
+    "ssim": 0.3263207166520849,
+    "seconds": 0.03078641719184816
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2649552864,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.03
+    },
+    "psnr": 18.388385378460082,
+    "ssim": 0.32179560954194836,
+    "seconds": 0.09652408305555582
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2649552864,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.06
+    },
+    "psnr": 21.62681728750609,
+    "ssim": 0.40751861044935606,
+    "seconds": 0.10762345907278359
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2649552864,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.12
+    },
+    "psnr": 23.935834671544512,
+    "ssim": 0.4694789736492618,
+    "seconds": 0.11195666715502739
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2649552864,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.24
+    },
+    "psnr": 23.00473427234998,
+    "ssim": 0.4674229431963099,
+    "seconds": 0.11441679182462394
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2649552864,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.03
+    },
+    "psnr": 18.360127295533367,
+    "ssim": 0.3215188706352584,
+    "seconds": 0.21840137499384582
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2649552864,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.06
+    },
+    "psnr": 21.610634773536198,
+    "ssim": 0.4112387721245716,
+    "seconds": 0.21707824990153313
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2649552864,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.12
+    },
+    "psnr": 23.824060204728973,
+    "ssim": 0.4865886006386752,
+    "seconds": 0.2009945421013981
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2649552864,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.24
+    },
+    "psnr": 22.682873123693774,
+    "ssim": 0.5041014704982181,
+    "seconds": 0.1910720421001315
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2944363911,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.5
+    },
+    "psnr": 20.27884968648869,
+    "ssim": 0.33041651412437656,
+    "seconds": 0.0014998340047895908
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2944363911,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.8
+    },
+    "psnr": 24.344195044364362,
+    "ssim": 0.4919674217587536,
+    "seconds": 0.0015717081259936094
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2944363911,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.2
+    },
+    "psnr": 25.412207045886422,
+    "ssim": 0.5820912011626699,
+    "seconds": 0.0018457500264048576
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2944363911,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.6
+    },
+    "psnr": 25.281881021977256,
+    "ssim": 0.623402331191672,
+    "seconds": 0.00236483383923769
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2944363911,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.03
+    },
+    "psnr": 18.754694125264145,
+    "ssim": 0.29896821065312434,
+    "seconds": 0.025161500088870525
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2944363911,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.06
+    },
+    "psnr": 21.678386583925167,
+    "ssim": 0.37856976094393163,
+    "seconds": 0.031828208826482296
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2944363911,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.12
+    },
+    "psnr": 23.443510685574754,
+    "ssim": 0.4026033745126239,
+    "seconds": 0.026644499972462654
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2944363911,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.24
+    },
+    "psnr": 22.28295248461144,
+    "ssim": 0.35657085998939714,
+    "seconds": 0.027581832837313414
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2944363911,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.03
+    },
+    "psnr": 18.701502215613058,
+    "ssim": 0.30208725397251185,
+    "seconds": 0.08704825001768768
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2944363911,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.06
+    },
+    "psnr": 22.17346581136137,
+    "ssim": 0.41334130254105705,
+    "seconds": 0.09185254201292992
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2944363911,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.12
+    },
+    "psnr": 24.935154989076405,
+    "ssim": 0.514701435878894,
+    "seconds": 0.09204399981535971
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2944363911,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.24
+    },
+    "psnr": 23.357877826787153,
+    "ssim": 0.5373914983433976,
+    "seconds": 0.08859045803546906
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2944363911,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.03
+    },
+    "psnr": 18.690597574694188,
+    "ssim": 0.301178295585051,
+    "seconds": 0.1792568329256028
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2944363911,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.06
+    },
+    "psnr": 22.20575322664684,
+    "ssim": 0.41518697477352245,
+    "seconds": 0.17660729191266
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2944363911,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.12
+    },
+    "psnr": 24.834511996959854,
+    "ssim": 0.5322165826155009,
+    "seconds": 0.17023437493480742
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 2944363911,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.24
+    },
+    "psnr": 22.897991980995638,
+    "ssim": 0.5816554765398608,
+    "seconds": 0.17654158314689994
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 938525102,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.5
+    },
+    "psnr": 22.412483011842355,
+    "ssim": 0.4413178244841263,
+    "seconds": 0.0014689168892800808
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 938525102,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.8
+    },
+    "psnr": 26.465313345437707,
+    "ssim": 0.630875149281634,
+    "seconds": 0.0014003748074173927
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 938525102,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.2
+    },
+    "psnr": 27.454713254659524,
+    "ssim": 0.6634801588183418,
+    "seconds": 0.0016014580614864826
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 938525102,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.6
+    },
+    "psnr": 27.303031975807897,
+    "ssim": 0.6382715595708197,
+    "seconds": 0.0023828339762985706
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 938525102,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.03
+    },
+    "psnr": 21.562066619819085,
+    "ssim": 0.3942617288056,
+    "seconds": 0.027434166055172682
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 938525102,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.06
+    },
+    "psnr": 24.041964829837358,
+    "ssim": 0.46106288511469423,
+    "seconds": 0.02760258410125971
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 938525102,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.12
+    },
+    "psnr": 24.140465745815018,
+    "ssim": 0.4035609958438861,
+    "seconds": 0.025119374971836805
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 938525102,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.24
+    },
+    "psnr": 23.40758605605035,
+    "ssim": 0.33661732539988315,
+    "seconds": 0.02527195797301829
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 938525102,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.03
+    },
+    "psnr": 21.563387132598567,
+    "ssim": 0.4081498270474036,
+    "seconds": 0.08535266690887511
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 938525102,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.06
+    },
+    "psnr": 24.825646845316772,
+    "ssim": 0.5373979986124154,
+    "seconds": 0.08607262512668967
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 938525102,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.12
+    },
+    "psnr": 25.37007774710802,
+    "ssim": 0.5354467638780765,
+    "seconds": 0.09633424994535744
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 938525102,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.24
+    },
+    "psnr": 24.405926781844123,
+    "ssim": 0.4568358599348274,
+    "seconds": 0.10164691600948572
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 938525102,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.03
+    },
+    "psnr": 21.507886254886767,
+    "ssim": 0.40704107536455214,
+    "seconds": 0.20640058303251863
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 938525102,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.06
+    },
+    "psnr": 24.772016571203586,
+    "ssim": 0.5462578211815651,
+    "seconds": 0.24948641704395413
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 938525102,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.12
+    },
+    "psnr": 25.14338741827455,
+    "ssim": 0.5606631987906608,
+    "seconds": 0.2547911670990288
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 938525102,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.24
+    },
+    "psnr": 24.01009841911907,
+    "ssim": 0.47785693119629996,
+    "seconds": 0.25965304183773696
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 826211959,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.5
+    },
+    "psnr": 19.312804704905567,
+    "ssim": 0.37849897582829456,
+    "seconds": 0.002234542043879628
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 826211959,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.8
+    },
+    "psnr": 22.9322359093322,
+    "ssim": 0.5178179723047208,
+    "seconds": 0.00212824996560812
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 826211959,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.2
+    },
+    "psnr": 23.328536230587318,
+    "ssim": 0.590851389865169,
+    "seconds": 0.0028805409092456102
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 826211959,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.6
+    },
+    "psnr": 22.84845294502666,
+    "ssim": 0.6190131177138039,
+    "seconds": 0.003074791980907321
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 826211959,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.03
+    },
+    "psnr": 17.408495057357644,
+    "ssim": 0.3235616164994774,
+    "seconds": 0.03550766687840223
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 826211959,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.06
+    },
+    "psnr": 20.01525081950387,
+    "ssim": 0.38843767628647147,
+    "seconds": 0.03861116711050272
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 826211959,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.12
+    },
+    "psnr": 21.049869968133272,
+    "ssim": 0.41284283466986077,
+    "seconds": 0.036319416016340256
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 826211959,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.24
+    },
+    "psnr": 19.495012406178898,
+    "ssim": 0.3221528965894354,
+    "seconds": 0.04054312501102686
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 826211959,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.03
+    },
+    "psnr": 17.382544086433224,
+    "ssim": 0.3258787575819461,
+    "seconds": 0.13197200000286102
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 826211959,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.06
+    },
+    "psnr": 20.426028668763717,
+    "ssim": 0.40965390081170594,
+    "seconds": 0.12359112501144409
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 826211959,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.12
+    },
+    "psnr": 22.383650040953874,
+    "ssim": 0.5265819045488931,
+    "seconds": 0.12026283307932317
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 826211959,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.24
+    },
+    "psnr": 20.461636189620393,
+    "ssim": 0.5028078305904312,
+    "seconds": 0.12173374998383224
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 826211959,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.03
+    },
+    "psnr": 17.36696552777365,
+    "ssim": 0.3254790023177641,
+    "seconds": 0.2458701659925282
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 826211959,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.06
+    },
+    "psnr": 20.437713688578153,
+    "ssim": 0.4097355646225524,
+    "seconds": 0.25163933308795094
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 826211959,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.12
+    },
+    "psnr": 22.395196229851543,
+    "ssim": 0.5450657597619976,
+    "seconds": 0.2585263329092413
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 25,
+    "noise_seed": 826211959,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.24
+    },
+    "psnr": 20.19503079432248,
+    "ssim": 0.5528155592526104,
+    "seconds": 0.24521224992349744
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 1324124692,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.5
+    },
+    "psnr": 24.203647505619607,
+    "ssim": 0.7301740169870475,
+    "seconds": 0.002187166828662157
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 1324124692,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.8
+    },
+    "psnr": 25.748220722594706,
+    "ssim": 0.8024450142127474,
+    "seconds": 0.0021389590110629797
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 1324124692,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.2
+    },
+    "psnr": 24.325482755242934,
+    "ssim": 0.7553176834374519,
+    "seconds": 0.0024955831468105316
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 1324124692,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.6
+    },
+    "psnr": 23.086480369108155,
+    "ssim": 0.6861269984867994,
+    "seconds": 0.0034367500338703394
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 1324124692,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.03
+    },
+    "psnr": 23.373454045805392,
+    "ssim": 0.70182370882983,
+    "seconds": 0.033269708044826984
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 1324124692,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.06
+    },
+    "psnr": 23.80942147840937,
+    "ssim": 0.6939234405907541,
+    "seconds": 0.03659104206599295
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 1324124692,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.12
+    },
+    "psnr": 21.41940681307881,
+    "ssim": 0.5555568699246275,
+    "seconds": 0.032612500013783574
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 1324124692,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.24
+    },
+    "psnr": 19.596521729140054,
+    "ssim": 0.4289284958824863,
+    "seconds": 0.032906875014305115
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 1324124692,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.03
+    },
+    "psnr": 23.617024681059867,
+    "ssim": 0.7144578119733566,
+    "seconds": 0.12397045898251235
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 1324124692,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.06
+    },
+    "psnr": 24.60312944315046,
+    "ssim": 0.7326227588184407,
+    "seconds": 0.12827825010754168
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 1324124692,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.12
+    },
+    "psnr": 22.01658710911921,
+    "ssim": 0.6019298752432514,
+    "seconds": 0.1323766668792814
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 1324124692,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.24
+    },
+    "psnr": 19.582223891974593,
+    "ssim": 0.41861903927486527,
+    "seconds": 0.12664829078130424
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 1324124692,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.03
+    },
+    "psnr": 23.55342859095748,
+    "ssim": 0.714105793920802,
+    "seconds": 0.23688941705040634
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 1324124692,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.06
+    },
+    "psnr": 24.443246997000404,
+    "ssim": 0.7359559534061976,
+    "seconds": 0.2735736249014735
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 1324124692,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.12
+    },
+    "psnr": 21.628673530952653,
+    "ssim": 0.6090061119633481,
+    "seconds": 0.21979741705581546
+  },
+  {
+    "image_id": "159029",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 1324124692,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.24
+    },
+    "psnr": 18.92811388399721,
+    "ssim": 0.4007810683340512,
+    "seconds": 0.22330387495458126
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 2907641380,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.5
+    },
+    "psnr": 24.79511146039262,
+    "ssim": 0.43570440852182984,
+    "seconds": 0.002037124941125512
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 2907641380,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.8
+    },
+    "psnr": 28.06136231774631,
+    "ssim": 0.6497634096159787,
+    "seconds": 0.001887833932414651
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 2907641380,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.2
+    },
+    "psnr": 27.938052969481532,
+    "ssim": 0.7270073974169996,
+    "seconds": 0.0021453339140862226
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 2907641380,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.6
+    },
+    "psnr": 27.198969046525082,
+    "ssim": 0.7351979293545989,
+    "seconds": 0.002283124951645732
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 2907641380,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.03
+    },
+    "psnr": 25.354639141737238,
+    "ssim": 0.47218267744953674,
+    "seconds": 0.03346833307296038
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 2907641380,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.06
+    },
+    "psnr": 26.920748714339933,
+    "ssim": 0.5760414312035623,
+    "seconds": 0.03269491717219353
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 2907641380,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.12
+    },
+    "psnr": 25.361296242144693,
+    "ssim": 0.5191962154863315,
+    "seconds": 0.032414125045761466
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 2907641380,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.24
+    },
+    "psnr": 23.949517467045503,
+    "ssim": 0.4601904055409722,
+    "seconds": 0.04929433390498161
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 2907641380,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.03
+    },
+    "psnr": 25.706475486226886,
+    "ssim": 0.49334896139494006,
+    "seconds": 0.12373466696590185
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 2907641380,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.06
+    },
+    "psnr": 28.037904209531575,
+    "ssim": 0.6810071962896346,
+    "seconds": 0.1102779998909682
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 2907641380,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.12
+    },
+    "psnr": 26.083566433990168,
+    "ssim": 0.6705680662027144,
+    "seconds": 0.10785279190167785
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 2907641380,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.24
+    },
+    "psnr": 24.40489792153921,
+    "ssim": 0.608621049088118,
+    "seconds": 0.11067737499251962
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 2907641380,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.03
+    },
+    "psnr": 25.732875374949703,
+    "ssim": 0.49439091122449286,
+    "seconds": 0.23378899996168911
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 2907641380,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.06
+    },
+    "psnr": 28.055287200938356,
+    "ssim": 0.6984902130591277,
+    "seconds": 0.23675199993886054
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 2907641380,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.12
+    },
+    "psnr": 25.930347127876164,
+    "ssim": 0.702954463150553,
+    "seconds": 0.22385654202662408
+  },
+  {
+    "image_id": "20008",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 2907641380,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.24
+    },
+    "psnr": 24.27016463808959,
+    "ssim": 0.6432405081366753,
+    "seconds": 0.1951308329589665
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 3960398820,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.5
+    },
+    "psnr": 23.037308971648834,
+    "ssim": 0.48374278005113086,
+    "seconds": 0.0014660409651696682
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 3960398820,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.8
+    },
+    "psnr": 26.241551484739723,
+    "ssim": 0.62230411974856,
+    "seconds": 0.0015513331163674593
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 3960398820,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.2
+    },
+    "psnr": 26.145781597930164,
+    "ssim": 0.6516159786592012,
+    "seconds": 0.0017948751337826252
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 3960398820,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.6
+    },
+    "psnr": 25.46732171060377,
+    "ssim": 0.6379099530914671,
+    "seconds": 0.0019342920277267694
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 3960398820,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.03
+    },
+    "psnr": 22.502739199943356,
+    "ssim": 0.4568042161298756,
+    "seconds": 0.023724708007648587
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 3960398820,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.06
+    },
+    "psnr": 24.60494197161686,
+    "ssim": 0.49999480339612373,
+    "seconds": 0.023908541072160006
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 3960398820,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.12
+    },
+    "psnr": 23.904327064923937,
+    "ssim": 0.4539433361281476,
+    "seconds": 0.02374058309942484
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 3960398820,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.24
+    },
+    "psnr": 22.767499807086196,
+    "ssim": 0.3884786545935796,
+    "seconds": 0.02359516709111631
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 3960398820,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.03
+    },
+    "psnr": 22.627237457943203,
+    "ssim": 0.47203382370317265,
+    "seconds": 0.08129979111254215
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 3960398820,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.06
+    },
+    "psnr": 25.525473901436186,
+    "ssim": 0.5601075439557704,
+    "seconds": 0.08487516618333757
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 3960398820,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.12
+    },
+    "psnr": 24.809354600505735,
+    "ssim": 0.5722669536316386,
+    "seconds": 0.08739829109981656
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 3960398820,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.24
+    },
+    "psnr": 23.16199477491475,
+    "ssim": 0.5024988218719133,
+    "seconds": 0.08947570901364088
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 3960398820,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.03
+    },
+    "psnr": 22.59363498285118,
+    "ssim": 0.473120693663074,
+    "seconds": 0.2372808330692351
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 3960398820,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.06
+    },
+    "psnr": 25.51245723214472,
+    "ssim": 0.5696277980557791,
+    "seconds": 0.23665708303451538
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 3960398820,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.12
+    },
+    "psnr": 24.579729862941704,
+    "ssim": 0.5986386603615096,
+    "seconds": 0.24543354101479053
+  },
+  {
+    "image_id": "155060",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 3960398820,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.24
+    },
+    "psnr": 22.71859297766989,
+    "ssim": 0.527161384232569,
+    "seconds": 0.24547966616228223
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 1136943290,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.5
+    },
+    "psnr": 23.246280369256066,
+    "ssim": 0.4467440809493403,
+    "seconds": 0.00295441597700119
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 1136943290,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.8
+    },
+    "psnr": 26.55236987989309,
+    "ssim": 0.6058712241773844,
+    "seconds": 0.002066624816507101
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 1136943290,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.2
+    },
+    "psnr": 26.576567942260297,
+    "ssim": 0.6690572571237855,
+    "seconds": 0.0026329581160098314
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 1136943290,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.6
+    },
+    "psnr": 25.903037588383672,
+    "ssim": 0.6823507010165609,
+    "seconds": 0.002378499833866954
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 1136943290,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.03
+    },
+    "psnr": 22.94901157609203,
+    "ssim": 0.44825514571527,
+    "seconds": 0.036674374947324395
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 1136943290,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.06
+    },
+    "psnr": 25.431226600089296,
+    "ssim": 0.515141028101282,
+    "seconds": 0.033525832928717136
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 1136943290,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.12
+    },
+    "psnr": 24.831012665703472,
+    "ssim": 0.4965191576674084,
+    "seconds": 0.0321721660438925
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 1136943290,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.24
+    },
+    "psnr": 22.93481074695944,
+    "ssim": 0.4298714422645881,
+    "seconds": 0.032077208859845996
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 1136943290,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.03
+    },
+    "psnr": 23.086650740465238,
+    "ssim": 0.46395709427411,
+    "seconds": 0.11672712513245642
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 1136943290,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.06
+    },
+    "psnr": 26.537816098355385,
+    "ssim": 0.5802012355084591,
+    "seconds": 0.10614754213020205
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 1136943290,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.12
+    },
+    "psnr": 26.156717942527496,
+    "ssim": 0.6430555779572469,
+    "seconds": 0.11719566700048745
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 1136943290,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.24
+    },
+    "psnr": 23.548329258175677,
+    "ssim": 0.5861485183369842,
+    "seconds": 0.11647454090416431
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 1136943290,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.03
+    },
+    "psnr": 23.06697508953605,
+    "ssim": 0.46323894666940174,
+    "seconds": 0.24973812513053417
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 1136943290,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.06
+    },
+    "psnr": 26.575056505299134,
+    "ssim": 0.5876896843147342,
+    "seconds": 0.25410412484779954
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 1136943290,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.12
+    },
+    "psnr": 25.93150579697369,
+    "ssim": 0.6712029623184744,
+    "seconds": 0.24252550001256168
+  },
+  {
+    "image_id": "286092",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 1136943290,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.24
+    },
+    "psnr": 23.00292613552174,
+    "ssim": 0.6184545012476149,
+    "seconds": 0.24004154093563557
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 3880339450,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.5
+    },
+    "psnr": 25.327904653928698,
+    "ssim": 0.588124700010015,
+    "seconds": 0.0019908330868929625
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 3880339450,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.8
+    },
+    "psnr": 28.523397518371866,
+    "ssim": 0.7290462028733814,
+    "seconds": 0.0019049171824008226
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 3880339450,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.2
+    },
+    "psnr": 28.46208269266389,
+    "ssim": 0.7122061204674527,
+    "seconds": 0.0024631661362946033
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 3880339450,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.6
+    },
+    "psnr": 27.816820377878386,
+    "ssim": 0.6620294217165555,
+    "seconds": 0.002605041954666376
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 3880339450,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.03
+    },
+    "psnr": 25.33930330594806,
+    "ssim": 0.5707361285481848,
+    "seconds": 0.034367583924904466
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 3880339450,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.06
+    },
+    "psnr": 25.925369934064967,
+    "ssim": 0.5450344007999065,
+    "seconds": 0.033352917060256004
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 3880339450,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.12
+    },
+    "psnr": 24.612366786814754,
+    "ssim": 0.4258373229545315,
+    "seconds": 0.03333737514913082
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 3880339450,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.24
+    },
+    "psnr": 23.862395924858046,
+    "ssim": 0.3670958188834558,
+    "seconds": 0.03509087488055229
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 3880339450,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.03
+    },
+    "psnr": 25.72840691116856,
+    "ssim": 0.6099894480078075,
+    "seconds": 0.1125022501219064
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 3880339450,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.06
+    },
+    "psnr": 27.05557468422323,
+    "ssim": 0.6527540439630568,
+    "seconds": 0.11756020784378052
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 3880339450,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.12
+    },
+    "psnr": 25.532004112980363,
+    "ssim": 0.5411581437205966,
+    "seconds": 0.11271100002340972
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 3880339450,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.24
+    },
+    "psnr": 24.460296439826017,
+    "ssim": 0.45849536051510476,
+    "seconds": 0.1252043331041932
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 3880339450,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.03
+    },
+    "psnr": 25.68823685044002,
+    "ssim": 0.6134862335400779,
+    "seconds": 0.24942225008271635
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 3880339450,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.06
+    },
+    "psnr": 27.005868407864305,
+    "ssim": 0.6744404600664075,
+    "seconds": 0.2381794590037316
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 3880339450,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.12
+    },
+    "psnr": 25.246356742308265,
+    "ssim": 0.567935321365973,
+    "seconds": 0.21043512504547834
+  },
+  {
+    "image_id": "100075",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 3880339450,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.24
+    },
+    "psnr": 23.99347764585287,
+    "ssim": 0.4740051157022404,
+    "seconds": 0.20785529096610844
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 2674950001,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.5
+    },
+    "psnr": 22.176189881761196,
+    "ssim": 0.47902503102777083,
+    "seconds": 0.001390084158629179
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 2674950001,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 0.8
+    },
+    "psnr": 24.735866509057868,
+    "ssim": 0.6184817962080777,
+    "seconds": 0.0021662500221282244
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 2674950001,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.2
+    },
+    "psnr": 24.11980182385106,
+    "ssim": 0.6713295229993707,
+    "seconds": 0.0018302078824490309
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 2674950001,
+    "method": "gaussian",
+    "parameters": {
+      "sigma_spatial": 1.6
+    },
+    "psnr": 23.232256877549645,
+    "ssim": 0.6734690774852474,
+    "seconds": 0.002121665980666876
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 2674950001,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.03
+    },
+    "psnr": 21.4264877219048,
+    "ssim": 0.45882492111907563,
+    "seconds": 0.025362333981320262
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 2674950001,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.06
+    },
+    "psnr": 23.491408332768824,
+    "ssim": 0.5434794316336176,
+    "seconds": 0.033685917034745216
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 2674950001,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.12
+    },
+    "psnr": 21.89531597529314,
+    "ssim": 0.5021988444431703,
+    "seconds": 0.025382041931152344
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 2674950001,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 1,
+      "sigma_color": 0.24
+    },
+    "psnr": 19.814743664800574,
+    "ssim": 0.38417381472287876,
+    "seconds": 0.02543283300474286
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 2674950001,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.03
+    },
+    "psnr": 21.558266981276837,
+    "ssim": 0.4633382770676276,
+    "seconds": 0.08902199985459447
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 2674950001,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.06
+    },
+    "psnr": 24.537777902877636,
+    "ssim": 0.5973176878238852,
+    "seconds": 0.08642162522301078
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 2674950001,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.12
+    },
+    "psnr": 23.21745551652366,
+    "ssim": 0.6623656651470636,
+    "seconds": 0.08075879188254476
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 2674950001,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 2,
+      "sigma_color": 0.24
+    },
+    "psnr": 20.474829306559997,
+    "ssim": 0.5412931836502715,
+    "seconds": 0.08294145786203444
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 2674950001,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.03
+    },
+    "psnr": 21.547155814631267,
+    "ssim": 0.4617932689610373,
+    "seconds": 0.17424487485550344
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 2674950001,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.06
+    },
+    "psnr": 24.57888579705338,
+    "ssim": 0.6004940909264118,
+    "seconds": 0.17265195888467133
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 2674950001,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.12
+    },
+    "psnr": 23.208938281146892,
+    "ssim": 0.6942421759514383,
+    "seconds": 0.17031104094348848
+  },
+  {
+    "image_id": "61060",
+    "noise": "poisson",
+    "level": 50,
+    "noise_seed": 2674950001,
+    "method": "bilateral",
+    "parameters": {
+      "sigma_spatial": 3,
+      "sigma_color": 0.24
+    },
+    "psnr": 20.148729829762118,
+    "ssim": 0.5763589140000114,
+    "seconds": 0.1853147498331964
+  }
+]
