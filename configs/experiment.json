@@ -1,0 +1,16 @@
+{
+  "run_id": "kodak24-v1",
+  "crop_size": 256,
+  "seed_labels": [0],
+  "conditions": [["gaussian", 10], ["gaussian", 25], ["gaussian", 50], ["poisson", 10], ["poisson", 25], ["poisson", 50]],
+  "network": {"steps": 1000, "learning_rate": 0.001, "hidden_channels": 48, "negative_slope": 0.2, "lr_step": 1000, "lr_gamma": 0.5, "consistency_weight": 1.0, "device": "mps", "deterministic": true},
+  "checkpoints": [100, 250, 500, 1000],
+  "gaussian_grid": [0.5, 0.8, 1.2, 1.6],
+  "bilateral_spatial_grid": [1, 2, 3],
+  "bilateral_color_grid": [0.03, 0.06, 0.12, 0.24],
+  "ablation_ids": ["kodim01", "kodim04", "kodim07", "kodim10", "kodim13", "kodim16", "kodim19", "kodim22"],
+  "ablation_conditions": [["gaussian", 25], ["poisson", 25]],
+  "correlation_rhos": [0.25, 0.5, 1.0],
+  "metric_outputs": "unclipped_float",
+  "selection_note": "1000 steps selected before test evaluation: the recorded Berkeley development pilot improved 0.1083 dB from 1000 to 2000 steps while taking another 14.4 seconds. One full noise-seed matrix and fixed eight-image ablations were chosen from the measured compute cost, without examining test scores."
+}

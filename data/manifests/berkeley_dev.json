@@ -1,0 +1,62 @@
+[
+  {
+    "id": "159029",
+    "dataset": "berkeley_dev",
+    "split": "dev",
+    "path": "data/raw/berkeley_dev/159029.jpg",
+    "source_url": "https://www2.eecs.berkeley.edu/Research/Projects/CS/vision/bsds/BSDS300/html/images/plain/normal/color/159029.jpg",
+    "sha256": "f8fd16aa4a73f8ba86879938dfede9d49c646abed42a1550fdf9c9d50d011d36",
+    "width": 481,
+    "height": 321
+  },
+  {
+    "id": "20008",
+    "dataset": "berkeley_dev",
+    "split": "dev",
+    "path": "data/raw/berkeley_dev/20008.jpg",
+    "source_url": "https://www2.eecs.berkeley.edu/Research/Projects/CS/vision/bsds/BSDS300/html/images/plain/normal/color/20008.jpg",
+    "sha256": "fef09bec8e1abcceb10ee1eccb36422dc7c913e5c03b0b32b7a317f317fe47ff",
+    "width": 321,
+    "height": 481
+  },
+  {
+    "id": "155060",
+    "dataset": "berkeley_dev",
+    "split": "dev",
+    "path": "data/raw/berkeley_dev/155060.jpg",
+    "source_url": "https://www2.eecs.berkeley.edu/Research/Projects/CS/vision/bsds/BSDS300/html/images/plain/normal/color/155060.jpg",
+    "sha256": "0fc66b4bc05e5429e6ebb7260ab6c9a47ff9e1605753982eb8c7ada688d151c3",
+    "width": 321,
+    "height": 481
+  },
+  {
+    "id": "286092",
+    "dataset": "berkeley_dev",
+    "split": "dev",
+    "path": "data/raw/berkeley_dev/286092.jpg",
+    "source_url": "https://www2.eecs.berkeley.edu/Research/Projects/CS/vision/bsds/BSDS300/html/images/plain/normal/color/286092.jpg",
+    "sha256": "de62290e49e8ebbd1f9f73833be9a07298225e7983d9e51dc576b249e0c411ab",
+    "width": 481,
+    "height": 321
+  },
+  {
+    "id": "100075",
+    "dataset": "berkeley_dev",
+    "split": "dev",
+    "path": "data/raw/berkeley_dev/100075.jpg",
+    "source_url": "https://www2.eecs.berkeley.edu/Research/Projects/CS/vision/bsds/BSDS300/html/images/plain/normal/color/100075.jpg",
+    "sha256": "2393a54b1993e438bd7be69f8d3a1ba5b337a48f89ca78dd0bba066dc1007e1d",
+    "width": 481,
+    "height": 321
+  },
+  {
+    "id": "61060",
+    "dataset": "berkeley_dev",
+    "split": "dev",
+    "path": "data/raw/berkeley_dev/61060.jpg",
+    "source_url": "https://www2.eecs.berkeley.edu/Research/Projects/CS/vision/bsds/BSDS300/html/images/plain/normal/color/61060.jpg",
+    "sha256": "f73fe310eb3da97b1d3b9baf50929f7fdd2f9fdf3faebc3346c64ec8205f626f",
+    "width": 481,
+    "height": 321
+  }
+]

@@ -1,0 +1,96 @@
+{
+  "protocol_sha256": "277daf190a95daac22e2787827b2034d68b8f7a0a74c731cc162fb4300f4bb0e",
+  "selection": "maximum mean raw PSNR over six fixed Berkeley development images, per condition",
+  "settings": {
+    "gaussian-10": {
+      "gaussian": {
+        "parameters": {
+          "sigma_spatial": 0.5
+        },
+        "dev_mean_psnr": 30.81478947049405
+      },
+      "bilateral": {
+        "parameters": {
+          "sigma_spatial": 3,
+          "sigma_color": 0.03
+        },
+        "dev_mean_psnr": 31.357598088329
+      }
+    },
+    "gaussian-25": {
+      "gaussian": {
+        "parameters": {
+          "sigma_spatial": 0.8
+        },
+        "dev_mean_psnr": 26.619376905187
+      },
+      "bilateral": {
+        "parameters": {
+          "sigma_spatial": 2,
+          "sigma_color": 0.06
+        },
+        "dev_mean_psnr": 26.425509415985843
+      }
+    },
+    "gaussian-50": {
+      "gaussian": {
+        "parameters": {
+          "sigma_spatial": 1.6
+        },
+        "dev_mean_psnr": 24.183394906029573
+      },
+      "bilateral": {
+        "parameters": {
+          "sigma_spatial": 2,
+          "sigma_color": 0.12
+        },
+        "dev_mean_psnr": 22.85627833353385
+      }
+    },
+    "poisson-10": {
+      "gaussian": {
+        "parameters": {
+          "sigma_spatial": 1.6
+        },
+        "dev_mean_psnr": 23.846238483469516
+      },
+      "bilateral": {
+        "parameters": {
+          "sigma_spatial": 2,
+          "sigma_color": 0.24
+        },
+        "dev_mean_psnr": 21.97767602776965
+      }
+    },
+    "poisson-25": {
+      "gaussian": {
+        "parameters": {
+          "sigma_spatial": 1.2
+        },
+        "dev_mean_psnr": 25.313655547738488
+      },
+      "bilateral": {
+        "parameters": {
+          "sigma_spatial": 2,
+          "sigma_color": 0.12
+        },
+        "dev_mean_psnr": 24.012666138326917
+      }
+    },
+    "poisson-50": {
+      "gaussian": {
+        "parameters": {
+          "sigma_spatial": 0.8
+        },
+        "dev_mean_psnr": 26.643794738733927
+      },
+      "bilateral": {
+        "parameters": {
+          "sigma_spatial": 2,
+          "sigma_color": 0.06
+        },
+        "dev_mean_psnr": 26.04961270659574
+      }
+    }
+  }
+}
